@@ -1,86 +1,58 @@
-/* --------------------------------------------------------------------
-   DAY SECTIONS
-   -------------------------------------------------------------------- */
+/* GIORNATE */
 .day-section {
-  padding: 56px 24px 20px;
-  border-bottom: 1px solid var(--line);
+  padding: 56px 20px 40px;
+  scroll-margin-top: 62px;
 }
-
+.day-section:nth-child(even) {
+  background: var(--white);
+}
 .day-head {
   max-width: var(--content-w);
-  margin: 0 auto 36px;
-  display: flex;
-  align-items: flex-end;
-  gap: 18px;
-  flex-wrap: wrap;
+  margin: 0 auto 24px;
 }
-
-.day-head .day-num {
-  font-family: var(--font-display);
-  font-size: 64px;
-  line-height: 0.85;
-  color: var(--line-color, var(--ink));
+.street-sign {
+  display: inline-block;
+  background: var(--sign-green);
+  color: var(--white);
+  border-radius: 8px;
+  padding: 12px 20px;
+  box-shadow:
+    inset 0 0 0 3px var(--sign-green),
+    inset 0 0 0 5px var(--white),
+    0 6px 14px rgba(0, 0, 0, 0.22);
 }
-
-.day-head .day-info h2 {
-  font-family: var(--font-display);
-  font-size: 28px;
-  letter-spacing: 0.01em;
-  margin: 0 0 4px;
-  color: var(--ink);
+.street-sign h2 {
+  font: 900 clamp(21px, 4.5vw, 30px)/1.2 var(--font-body);
+  margin: 0;
 }
-
-.day-head .day-info .day-date {
-  font-family: var(--font-mono);
-  font-size: 12.5px;
-  color: var(--ink-faint);
+.day-date {
+  margin-top: 12px;
+  font-weight: 700;
+  color: var(--red);
 }
-
-.day-summary {
-  max-width: 560px;
-  margin: 0 auto 28px;
-  color: var(--ink-soft);
-  font-size: 15.5px;
-}
-
 .day-banner-wrap {
   max-width: var(--content-w);
   margin: 0 auto 24px;
-  border-radius: var(--radius-l);
-  overflow: hidden;
-  box-shadow: var(--shadow-m);
+  border: 6px solid var(--white);
+  outline: 2px solid var(--navy);
+  box-shadow: var(--shadow);
+  background: var(--navy);
 }
-
 .day-banner-wrap img {
   width: 100%;
-  height: 260px;
+  height: clamp(190px, 40vw, 340px);
   object-fit: cover;
-  display: block;
-  transition: transform 0.6s var(--ease);
 }
-.day-banner-wrap:hover img {
-  transform: scale(1.03);
+.day-summary {
+  max-width: var(--content-w);
+  margin: 0 auto 28px;
+  font-size: 17px;
+  color: var(--ink-soft);
 }
-
-@media (max-width: 640px) {
-  .day-banner-wrap img {
-    height: 180px;
-  }
-}
-
 .stop-img {
   width: 100%;
-  max-height: 320px;
+  max-height: 340px;
   object-fit: cover;
-  display: block;
-  margin-top: 10px;
-  border-radius: var(--radius-m);
-  box-shadow: var(--shadow-s);
-  transition:
-    transform 0.4s var(--ease),
-    box-shadow 0.4s var(--ease);
-}
-.stop-img:hover {
-  transform: translateY(-2px);
-  box-shadow: var(--shadow-m);
+  margin-top: 14px;
+  border-radius: 10px;
 }

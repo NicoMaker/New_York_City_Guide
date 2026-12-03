@@ -33,11 +33,11 @@ export function renderTransitSection(transit) {
     .join("");
 
   el.innerHTML = `
-    <h2 class="section-title">Come muoversi in metro 🇺🇸</h2>
+    <h2 class="section-title">Come muoversi in metro</h2>
     <p class="section-lead">${esc(transit.intro)}</p>
     <div class="transit-fare-box"><strong>Tariffe:</strong> ${esc(transit.fare)}</div>
     <div class="transit-lines">${linesHTML}</div>
-    <h3 style="max-width:var(--content-w);margin:0 auto 14px;font-family:var(--font-display);font-size:19px;color:var(--white)">${esc(transit.airport.title)}</h3>
+    <h3 class="airport-title">${esc(transit.airport.title.replace("🇺🇸", "").trim())}</h3>
     <div class="airport-options">${airportHTML}</div>
   `;
 }

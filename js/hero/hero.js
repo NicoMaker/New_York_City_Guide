@@ -1,15 +1,16 @@
 // ==========================================================================
 // render-hero.js — header con badge, titolo, voli, e striscia "at a glance"
 // ==========================================================================
-import { esc } from "../core/utils.js";
+import { esc, noFlag } from "../core/utils.js";
 
 export function renderHero(trip) {
   const header = document.getElementById("heroSection");
   header.innerHTML = `
+    <div class="hero-stars" aria-hidden="true">${"<i></i>".repeat(13)}</div>
     <div class="wrap">
-      <div class="hero-badge"><span class="dot"></span> ${esc(trip.badge)}</div>
+      <p class="hero-badge">${esc(noFlag(trip.badge))}</p>
       <h1>${trip.titleLines.map(esc).join("<br>")}</h1>
-      <p class="sub">${esc(trip.sub)}</p>
+      <p class="sub">${esc(noFlag(trip.sub))}</p>
       <p class="lead">${esc(trip.lead)}</p>
       <div class="flight-cards">
         ${trip.flights

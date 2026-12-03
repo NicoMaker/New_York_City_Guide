@@ -4,6 +4,7 @@
 // ==========================================================================
 import {
   esc,
+  noFlag,
   googleMapsLink,
   osmEmbedUrl,
   osmLink,
@@ -26,7 +27,7 @@ export function renderStop(stop, index, lineColorMap) {
   `;
 
   const osmEmbed = hasCoords
-    ? `<iframe class="osm-embed" loading="lazy" src="${osmEmbedUrl(stop.lat, stop.lon)}" title="Mappa OpenStreetMap — ${esc(stop.title)}"></iframe>`
+    ? `<iframe class="osm-embed" loading="lazy" data-src="${osmEmbedUrl(stop.lat, stop.lon)}" title="Mappa OpenStreetMap — ${esc(stop.title)}"></iframe>`
     : "";
 
   const imgHTML = stop.image
@@ -40,19 +41,19 @@ export function renderStop(stop, index, lineColorMap) {
 
   return `
     <div class="stop${noteClass}${midnightClass}" data-index="${index}">
-      <div class="stop-head">
+      <button class="stop-head" type="button" aria-expanded="false">
         <span class="stop-time">${esc(stop.time)}</span>
-        <span class="stop-title">${esc(stop.title)}</span>
-        <span class="stop-toggle">＋</span>
-      </div>
-      <div class="stop-body"><div class="stop-body-inner">
-        <span class="stop-tag${tagClass}">${esc(stop.tag)}</span>
+        <span class="stop-title">${esc(noFlag(stop.title))}</span>
+        <span class="stop-toggle" aria-hidden="true">＋</span>
+      </button>
+      <div class="stop-body"><div class="stop-body-inner"><div class="stop-content">
+        <span class="stop-tag${tagClass}">${esc(noFlag(stop.tag))}</span>
         <p>${esc(stop.text)}</p>
         ${addrHTML}
         ${linksHTML}
         ${imgHTML}
         ${osmEmbed}
-      </div></div>
+      </div></div></div>
     </div>`;
 }
 

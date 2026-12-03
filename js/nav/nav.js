@@ -30,8 +30,8 @@ export function renderDayNav(days) {
   scroller.innerHTML = days
     .map(
       (d) => `
-    <button data-target="${esc(d.id)}" style="color:${esc(d.color)}">
-      <span class="chip"></span>${esc(d.date.split("—")[0].split(",")[0].trim().toUpperCase())} · ${esc(d.title.split(" ")[0].toUpperCase())}
+    <button type="button" data-target="${esc(d.id)}">
+      ${esc(d.date.split(" ").slice(0, 3).join(" "))}
     </button>`,
     )
     .join("");
@@ -133,10 +133,9 @@ export function renderDayNav(days) {
           );
           buttons.forEach((b) => b.classList.toggle("active", b === activeBtn));
           if (activeBtn)
-            activeBtn.scrollIntoView({
+            scroller.scrollTo({
+              left: activeBtn.offsetLeft - scroller.clientWidth / 2,
               behavior: "smooth",
-              inline: "center",
-              block: "nearest",
             });
         }
       });

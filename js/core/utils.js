@@ -76,3 +76,8 @@ export function fmtDistance(km) {
   if (km < 1) return `${Math.round(km * 1000)} m`;
   return `${km.toFixed(1)} km`;
 }
+
+/** Toglie le emoji bandiera dai titoli (su Windows appaiono come "US") */
+export function noFlag(str = "") {
+  return str.replace(/\u{1F1FA}\u{1F1F8}/gu, "").trim();
+}

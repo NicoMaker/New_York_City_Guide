@@ -1,166 +1,147 @@
-/* timeline */
+/* TIMELINE — tappe e spostamenti */
 .timeline {
   max-width: var(--content-w);
   margin: 0 auto;
-  position: relative;
-  padding-left: 28px;
 }
-
-.timeline::before {
-  content: "";
-  position: absolute;
-  left: 5px;
-  top: 6px;
-  bottom: 6px;
-  width: 2px;
-  background: var(--line-color, var(--ink));
-  opacity: 0.35;
-}
-
 .stop {
-  position: relative;
-  padding-bottom: 10px;
-}
-.stop:last-child {
-  padding-bottom: 4px;
-}
-
-.stop::before {
-  content: "";
-  position: absolute;
-  left: -28px;
-  top: 5px;
-  width: 12px;
-  height: 12px;
-  border-radius: 50%;
   background: var(--white);
-  border: 3px solid var(--line-color, var(--ink));
+  border: 2px solid var(--navy);
+  border-radius: 10px;
+  overflow: hidden;
+  scroll-margin-top: 80px;
 }
-
 .stop-head {
+  width: 100%;
   display: flex;
-  align-items: baseline;
-  gap: 12px;
+  align-items: stretch;
+  gap: 14px;
+  background: none;
+  border: 0;
+  padding: 0 14px 0 0;
   cursor: pointer;
-  padding: 4px 0;
-}
-
-.stop-time {
-  font-family: var(--font-mono);
-  font-size: 12.5px;
-  color: var(--line-color, var(--ink));
-  min-width: 48px;
-  flex-shrink: 0;
-}
-
-.stop-title {
-  font-size: 17px;
-  font-weight: 600;
+  text-align: left;
   color: var(--ink);
-  flex: 1;
 }
-
+.stop-time {
+  flex: none;
+  width: 76px;
+  display: grid;
+  place-items: center;
+  background: var(--navy);
+  color: var(--white);
+  font-weight: 900;
+}
+.stop-title {
+  flex: 1;
+  padding: 14px 0;
+  font-weight: 700;
+  font-size: 17px;
+  line-height: 1.35;
+}
 .stop-toggle {
-  font-size: 13px;
-  color: var(--ink-faint);
-  flex-shrink: 0;
-  transition: transform 0.2s ease;
+  align-self: center;
+  font-size: 22px;
+  color: var(--red);
+  transition: transform 0.2s;
 }
 .stop.open .stop-toggle {
   transform: rotate(45deg);
 }
-
 .stop-body {
-  max-height: 0;
-  overflow: hidden;
-  transition: max-height 0.28s ease;
+  display: grid;
+  grid-template-rows: 0fr;
+  visibility: hidden;
+  transition:
+    grid-template-rows 0.3s,
+    visibility 0.3s;
 }
 .stop.open .stop-body {
-  max-height: 900px;
+  grid-template-rows: 1fr;
+  visibility: visible;
 }
-
 .stop-body-inner {
-  padding: 6px 0 4px 60px;
-  font-size: 14.5px;
+  overflow: hidden;
+  min-height: 0;
+}
+.stop-content {
+  padding: 16px 18px 20px;
+  border-top: 2px solid var(--navy);
   color: var(--ink-soft);
 }
-
-.stop-body-inner .stop-tag {
-  display: inline-block;
-  font-family: var(--font-mono);
-  font-size: 11px;
-  letter-spacing: 0.03em;
-  color: var(--line-color, var(--ink));
-  background: color-mix(in srgb, var(--line-color, var(--ink)) 12%, white);
-  padding: 3px 8px;
-  border-radius: var(--radius-s);
-  margin-bottom: 8px;
+.stop-content p {
+  margin: 10px 0 0;
 }
-
-.stop-body-inner .stop-addr {
-  font-family: var(--font-mono);
-  font-size: 12.5px;
-  color: var(--ink-faint);
-  margin-top: 8px;
-}
-
-.stop-body-inner a.map-link {
+.stop-tag {
   display: inline-block;
-  margin-top: 8px;
-  margin-right: 14px;
+  background: var(--paper-2);
+  color: var(--navy);
+  font-weight: 700;
   font-size: 13px;
-  text-decoration: underline;
-  color: var(--line-color, var(--ink));
+  border-radius: 4px;
+  padding: 2px 9px;
 }
-
-.stop-body-inner .osm-embed {
-  width: 100%;
-  height: 200px;
-  border: 1px solid var(--line);
-  margin-top: 10px;
-  border-radius: var(--radius-s);
-  filter: grayscale(0.15);
-}
-
-.stop.note .stop-title {
-  font-style: italic;
-  color: var(--ink-soft);
-  font-weight: 500;
-}
-
-/* --------------------------------------------------------------------
-   TAPPA CAPODANNO — evidenzia le tappe di Times Square (tag "CAPODANNO")
-   con un bagliore dorato, senza rompere lo stile della timeline.
-   -------------------------------------------------------------------- */
-.stop-body-inner .stop-tag.tag-capodanno {
-  color: var(--taxi-ink);
-  background: linear-gradient(120deg, var(--taxi), #ffd75e);
-  box-shadow: 0 0 0 1px rgba(242, 183, 5, 0.5);
-}
-
-.stop.is-midnight::before {
+.stop-tag.tag-capodanno {
   background: var(--taxi);
-  border-color: var(--taxi);
-  box-shadow: 0 0 0 4px rgba(242, 183, 5, 0.25);
-  animation: ballDropPulse 2.4s var(--ease) infinite;
+  color: var(--ink);
+}
+.stop-addr {
+  font-size: 14px;
+  color: var(--ink-faint);
+}
+.map-link {
+  display: inline-block;
+  margin: 12px 8px 0 0;
+  padding: 7px 14px;
+  border: 2px solid var(--navy);
+  border-radius: 6px;
+  color: var(--navy);
+  font-weight: 700;
+  font-size: 14px;
+  text-decoration: none;
+}
+.map-link:hover {
+  background: var(--navy);
+  color: var(--white);
+}
+.osm-embed {
+  width: 100%;
+  height: 220px;
+  margin-top: 14px;
+  border: 1px solid var(--line);
+}
+.stop.is-midnight {
+  border-color: var(--red);
+  box-shadow: 6px 6px 0 var(--red);
+}
+.stop.is-midnight .stop-time {
+  background: var(--red);
 }
 
-.stop.is-midnight .stop-title {
-  color: var(--taxi-ink);
+.stop-connector {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 10px;
+  margin-left: 37px;
+  padding: 12px 0 12px 22px;
+  border-left: 4px dashed var(--taxi);
+  font-size: 14px;
+  color: var(--ink-faint);
 }
-
-@keyframes ballDropPulse {
-  0%,
-  100% {
-    box-shadow: 0 0 0 4px rgba(242, 183, 5, 0.25);
+.sc-mode {
+  font-weight: 700;
+  color: var(--ink);
+  text-transform: capitalize;
+}
+.sc-note {
+  flex-basis: 100%;
+}
+@media (max-width: 480px) {
+  .stop-time {
+    width: 62px;
+    font-size: 14px;
   }
-  50% {
-    box-shadow: 0 0 0 8px rgba(242, 183, 5, 0.12);
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .stop.is-midnight::before {
-    animation: none;
+  .stop-connector {
+    margin-left: 30px;
   }
 }

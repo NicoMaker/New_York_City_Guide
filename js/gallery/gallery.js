@@ -3,7 +3,8 @@
 // sopra i dati/timeline di ogni giornata. Click su una foto -> scrolla
 // e apre la tappa corrispondente nella timeline sottostante.
 // ==========================================================================
-import { esc } from "../core/utils.js";
+import { esc, noFlag } from "../core/utils.js";
+import { openStop } from "../interactions/interactions.js";
 
 export function renderDayGallery(day) {
   const withImages = day.stops
@@ -18,14 +19,13 @@ export function renderDayGallery(day) {
     <button class="gallery-thumb" data-stop-index="${s.index}" data-day="${esc(day.id)}" type="button">
       <span class="gt-time">${esc(s.time)}</span>
       <img src="${esc(s.image.src)}" alt="${esc(s.image.alt)}" loading="lazy">
-      <span class="gt-caption">${esc(s.title)}</span>
+      <span class="gt-caption">${esc(noFlag(s.title))}</span>
     </button>`,
     )
     .join("");
 
   return `
     <div class="day-gallery">
-      <p class="day-gallery-label">Scorri le foto della giornata</p>
       <div class="day-gallery-scroll">${thumbs}</div>
     </div>`;
 }
@@ -40,7 +40,7 @@ export function bindGalleryClicks(root) {
         `#${day} .stop[data-index="${idx}"]`,
       );
       if (!stopEl) return;
-      stopEl.classList.add("open");
+      openStop(stopEl, true);
       stopEl.scrollIntoView({ behavior: "smooth", block: "center" });
     });
   });
