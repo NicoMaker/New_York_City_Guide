@@ -1,0 +1,10 @@
+// foto reali da Wikipedia: una per ogni tappa
+const M = [["Atterraggio|In aeroporto|^Decollo|bagagli", "John F. Kennedy International Airport"], ["Mezzanotte|attesa nel|perimetro", "Times Square Ball"], ["Times Square by", "Times Square"], ["Cena veloce|Check-in", "Times Square"], ["Bryant", "Bryant Park"], ["Grand Central", "Grand Central Terminal"], ["Edge", "Edge (observation deck)"], ["Vessel", "Vessel (structure)"], ["Patrizio", "St. Patrick's Cathedral (Midtown Manhattan)"], ["Top of the Rock", "30 Rockefeller Plaza"], ["Rockefeller", "Rockefeller Center"], ["Hell's", "Hell's Kitchen, Manhattan"], ["Battery", "The Battery (Manhattan)"], ["Statua", "Statue of Liberty"], ["Ellis", "Ellis Island"], ["Bowling", "Bowling Green (New York City)"], ["9/11", "National September 11 Memorial & Museum"], ["Wall Street", "Wall Street"], ["elicottero", "Downtown Manhattan Heliport"], ["Ponte di Brooklyn", "Brooklyn Bridge"], ["DUMBO", "Dumbo, Brooklyn"], ["Broadway", "Broadway theatre"], ["125th", "125th Street (Manhattan)"], ["Apollo", "Apollo Theater"], ["Abyssinian", "Abyssinian Baptist Church"], ["Strivers", "Strivers' Row"], ["Sylvia", "Sylvia's Restaurant of Harlem"], ["Central Park", "Central Park"], ["High Line", "High Line"], ["Little Island", "Little Island at Pier 55"], ["Chelsea Market", "Chelsea Market"], ["Greenwich", "Washington Square Park"], ["SoHo", "SoHo, Manhattan"], ["Intrepid", "Intrepid Museum"], ["Pier 78", "West Midtown Ferry Terminal"], ["Empire", "Empire State Building"], ["Macy", "Macy's Herald Square"], ["Koreatown", "Koreatown, Manhattan"], ["Chrysler", "Chrysler Building"], [".", "Midtown Manhattan"]];
+const cache = {};
+export function wikiTitle(t) { return M.find(([k]) => new RegExp(k, "i").test(t))[1]; }
+export function wikiPhoto(title) {
+  return (cache[title] ??= fetch("https://en.wikipedia.org/api/rest_v1/page/summary/" + encodeURIComponent(title.replaceAll(" ", "_")))
+    .then((r) => (r.ok ? r.json() : null))
+    .then((j) => j?.thumbnail?.source || null)
+    .catch(() => null));
+}

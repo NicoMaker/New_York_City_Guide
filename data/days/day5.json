@@ -14,28 +14,32 @@
       "time": "09:00",
       "title": "Colazione con calma & check-out",
       "tag": "LOGISTICA",
-      "text": "Chiedi in hotel di lasciare i bagagli in deposito dopo il check-out, così l'ultima mattinata resta libera senza valigie al seguito."
+      "text": "Check-out entro le 11:00: lasciate i bagagli in deposito all'hotel.",
+      "address": "EVEN Hotel Times Square South, 321 W 35th St, New York, NY 10001",
+      "lat": 40.7535,
+      "lon": -73.9939,
+      "mapQuery": "EVEN Hotel New York Times Square South, 321 W 35th St"
     },
     {
       "time": "10:00",
       "title": "Grand Central Terminal",
       "tag": "ARCHITETTURA",
       "text": "La grande sala con il soffitto a volta blu dipinto di costellazioni è gratuita e a due passi da Midtown. Da fuori, bella vista sul Chrysler Building.",
-      "address": "89 E 42nd St, Manhattan",
+      "address": "89 E 42nd St (e Park Ave)",
       "lat": 40.7527,
       "lon": -73.9772,
       "image": {
         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Grand_Central_Station_Main_Concourse_Jan_2006.jpg?width=900",
         "alt": "Sala principale di Grand Central Terminal"
       },
-      "mapQuery": "Grand+Central+Terminal"
+      "mapQuery": "Grand Central Terminal"
     },
     {
       "time": "10:45",
       "title": "Chrysler Building e Tudor City",
       "tag": "TAPPA LEGGERA",
       "text": "Due passi da Grand Central: l'atrio Art Déco del Chrysler Building e il ponte di Tudor City sulla 42nd Street.",
-      "address": "405 Lexington Ave",
+      "address": "405 Lexington Ave e E 42nd St",
       "lat": 40.7516,
       "lon": -73.9755,
       "mapQuery": "Chrysler Building"
@@ -44,26 +48,38 @@
       "time": "11:45",
       "title": "Tempo libero vicino all'hotel",
       "tag": "TEMPO LIBERO",
-      "text": "Ultimi acquisti, un bagel o un pretzel, senza allontanarsi dai bagagli."
+      "text": "Ultimi acquisti, un bagel o un pretzel, senza allontanarsi dai bagagli.",
+      "address": "EVEN Hotel Times Square South, 321 W 35th St, New York, NY 10001",
+      "lat": 40.7535,
+      "lon": -73.9939,
+      "mapQuery": "EVEN Hotel New York Times Square South, 321 W 35th St"
     },
     {
       "time": "13:00",
       "title": "Pranzo leggero",
       "tag": "CIBO",
-      "text": "Meglio qualcosa di rapido: un deli o un food hall vicino a dove recuperi i bagagli."
+      "text": "Meglio qualcosa di rapido: un deli o un food hall vicino a dove recuperi i bagagli.",
+      "address": "EVEN Hotel Times Square South, 321 W 35th St, New York, NY 10001",
+      "lat": 40.7535,
+      "lon": -73.9939,
+      "mapQuery": "EVEN Hotel New York Times Square South, 321 W 35th St"
     },
     {
       "time": "14:00",
       "title": "Recupero bagagli e partenza verso JFK",
       "tag": "ATTENZIONE ORARI",
-      "text": "Per essere in aeroporto entro le 17:00, parti da Manhattan indicativamente tra le 14:00 e le 14:30: in taxi/Uber conta 45-70 minuti (di più con traffico), in AirTrain + subway 70-90 minuti. Meglio abbondare, soprattutto se parti da zone centrali con traffico imprevedibile."
+      "text": "Partite dall'hotel tra le 14:00 e le 14:30. Siete vicini a Penn Station: LIRR fino a Jamaica e poi AirTrain è un'opzione comoda; in alternativa subway E + AirTrain, oppure taxi.",
+      "address": "EVEN Hotel Times Square South, 321 W 35th St, New York, NY 10001",
+      "lat": 40.7535,
+      "lon": -73.9939,
+      "mapQuery": "EVEN Hotel New York Times Square South, 321 W 35th St"
     },
     {
       "time": "17:00",
       "title": "In aeroporto — check-in e sicurezza",
       "tag": "OBIETTIVO",
       "text": "Con 3 ore di anticipo sul volo delle 20:00 hai margine comodo per check-in, controlli di sicurezza e un ultimo caffè al gate.",
-      "address": "John F. Kennedy International Airport, Queens",
+      "address": "John F. Kennedy International Airport, Queens, NY 11430",
       "lat": 40.6413,
       "lon": -73.7781
     },
@@ -75,15 +91,17 @@
       "image": {
         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/2022_JetBlue_Terminal_5_JFK_Airport_1.jpg?width=900",
         "alt": "Terminal dell'aeroporto JFK pronto per il volo di rientro"
-      }
+      },
+      "address": "John F. Kennedy International Airport, Queens, NY 11430",
+      "mapQuery": "John F. Kennedy International Airport, Queens, NY 11430"
     }
   ],
   "links": [
     {
       "mode": "a piedi",
       "line": null,
-      "distanceKm": 0.4,
-      "minutes": 6,
+      "distanceKm": 1.8,
+      "minutes": 24,
       "note": "Verso Grand Central"
     },
     {
@@ -96,23 +114,23 @@
     {
       "mode": "a piedi",
       "line": null,
-      "distanceKm": 1.0,
-      "minutes": 13,
+      "distanceKm": 2.0,
+      "minutes": 27,
       "note": "Rientro verso l'hotel"
     },
     {
       "mode": "a piedi",
       "line": null,
-      "distanceKm": 0.3,
-      "minutes": 4,
-      "note": "Verso il pranzo"
+      "distanceKm": 0,
+      "minutes": 0,
+      "note": "In hotel"
     },
     {
       "mode": "a piedi",
       "line": null,
-      "distanceKm": 0.2,
-      "minutes": 3,
-      "note": "Recupero bagagli"
+      "distanceKm": 0,
+      "minutes": 0,
+      "note": "In hotel"
     },
     {
       "mode": "AirTrain + Subway A / Taxi",

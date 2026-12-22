@@ -8,48 +8,48 @@
     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Harlem_-_Apollo_Theater.jpg?width=1200",
     "alt": "Apollo Theater sulla 125th Street a Harlem"
   },
-  "summary": "Mattina ad Harlem, pranzo da Sylvia's, breve giro a Central Park e pomeriggio libero sulla High Line. Sera libera. Si chiude con Little Island e Chelsea Market.",
+  "summary": "Mattina ad Harlem, pranzo da Sylvia's e breve giro a Central Park, poi rientro in hotel. Si riparte per High Line, Little Island e Chelsea Market; sera libera.",
   "stops": [
     {
       "time": "09:00",
       "title": "Arrivo a Harlem — 125th Street",
       "tag": "QUARTIERE",
       "text": "Prendi la linea A/B/C/D fino a 125 St. La strada è il cuore commerciale e culturale del quartiere: negozi storici, venditori ambulanti e il viavai della domenica mattina.",
-      "address": "125th St, Harlem, Manhattan",
+      "address": "W 125th St e Frederick Douglass Blvd",
       "lat": 40.8093,
       "lon": -73.9482,
-      "mapQuery": "125th+Street+Harlem+New+York"
+      "mapQuery": "125th Street Harlem New York"
     },
     {
       "time": "09:15",
       "title": "Apollo Theater",
       "tag": "STORIA MUSICALE",
       "text": "Sosta davanti alla facciata storica, poi 15-20 minuti a piedi verso la chiesa.",
-      "address": "253 W 125th St, Harlem",
+      "address": "253 W 125th St",
       "lat": 40.8102,
       "lon": -73.95,
       "image": {
         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Apollo_Theater_2010.jpg?width=900",
         "alt": "Facciata dell'Apollo Theater ad Harlem"
       },
-      "mapQuery": "Apollo+Theater+Harlem"
+      "mapQuery": "Apollo Theater Harlem"
     },
     {
       "time": "10:00",
       "title": "Domenica gospel — Abyssinian Baptist Church",
       "tag": "ESPERIENZA",
       "text": "La funzione domenicale è alle 10:00 e i nuovi visitatori sono benvenuti. Arriva in anticipo, chiama per conferma (212-862-7474) e rispetta il luogo di culto.",
-      "address": "132 W 138th St, Harlem",
+      "address": "132 W 138th St",
       "lat": 40.81667,
       "lon": -73.94167,
-      "mapQuery": "Abyssinian+Baptist+Church+Harlem"
+      "mapQuery": "Abyssinian Baptist Church Harlem"
     },
     {
       "time": "11:30",
       "title": "Strivers' Row e Schomburg Center (esterno)",
       "tag": "PASSEGGIATA",
       "text": "Le case storiche di 138th-139th St. Lo Schomburg Center la domenica è chiuso: si vede da fuori.",
-      "address": "W 138th-139th St",
+      "address": "W 138th e W 139th St, tra Adam Clayton Powell Jr Blvd e Frederick Douglass Blvd",
       "lat": 40.818,
       "lon": -73.9435,
       "mapQuery": "Strivers' Row Harlem"
@@ -59,31 +59,41 @@
       "title": "Brunch soul food da Sylvia's",
       "tag": "CIBO ICONICO",
       "text": "Pranzo ad Harlem, soul food dal 1962. Prenota o mettiti in lista.",
-      "address": "328 Malcolm X Blvd, Harlem",
+      "address": "328 Malcolm X Blvd (Lenox Ave)",
       "lat": 40.8078,
       "lon": -73.9428,
       "image": {
         "src": "https://c8.alamy.com/comp/DYE324/sylvias-restaurant-of-harlem-legendary-soul-food-restaurant-at-328-DYE324.jpg",
         "alt": "L'insegna di Sylvia's Restaurant ad Harlem"
       },
-      "mapQuery": "Sylvia's+Restaurant+Harlem"
+      "mapQuery": "Sylvia's Restaurant Harlem"
     },
     {
       "time": "13:45",
       "title": "Central Park — passeggiata breve",
       "tag": "PARCO",
-      "text": "Passeggiata corta: la luce cala presto. Ingresso da nord e poi metro verso la High Line.",
-      "address": "Central Park North",
+      "text": "Passeggiata breve all'estremità nord del parco, sulla strada del ritorno. Verso le 14:15 metro 2/3 da Central Park North (110 St) a 34 St-Penn Station.",
+      "address": "Central Park North (110th St) e Lenox Ave",
       "lat": 40.7968,
       "lon": -73.9497,
       "mapQuery": "Central Park Harlem Meer"
     },
     {
+      "time": "14:45",
+      "title": "Rientro in hotel e pausa",
+      "tag": "HOTEL",
+      "text": "Si torna in hotel dopo la mattina ad Harlem e il giro a Central Park. Breve pausa al caldo e si riparte alle 15:15.",
+      "address": "EVEN Hotel Times Square South, 321 W 35th St, New York, NY 10001",
+      "lat": 40.7535,
+      "lon": -73.9939,
+      "mapQuery": "EVEN Hotel New York Times Square South, 321 W 35th St"
+    },
+    {
       "time": "15:30",
       "title": "High Line",
       "tag": "POMERIGGIO LIBERO",
-      "text": "Spostata qui da lunedì. Tratto corto verso Hudson Yards, che fa anche da riparo al coperto. Il Met e il Guggenheim sono tolti. Sera libera.",
-      "address": "Ingresso W 30th St / Hudson Yards",
+      "text": "Dall'hotel sono pochi minuti a piedi. Si percorre verso sud fino a Little Island. Il Met e il Guggenheim sono tolti.",
+      "address": "W 30th St e 11th Ave",
       "lat": 40.7528,
       "lon": -74.0035,
       "image": {
@@ -97,7 +107,7 @@
       "title": "Little Island",
       "tag": "TAPPA LEGGERA",
       "text": "Piccolo parco sospeso sull'Hudson, gratuito, in fondo alla High Line. Controlla l'orario di gennaio. Con vento forte si può saltare.",
-      "address": "Pier 55, Hudson River Park, W 13th St",
+      "address": "Hudson River Greenway, altezza W 13th St",
       "lat": 40.742,
       "lon": -74.0102,
       "mapQuery": "Little Island New York"
@@ -107,10 +117,20 @@
       "title": "Chelsea Market",
       "tag": "AL CALDO",
       "text": "Mercato coperto (domenica aperto 7:00–22:00): giro tra i banchi, merenda o cena anticipata. Poi serata libera.",
-      "address": "75 9th Ave",
+      "address": "75 9th Ave, tra W 15th e W 16th St",
       "lat": 40.7424,
       "lon": -74.0061,
       "mapQuery": "Chelsea Market"
+    },
+    {
+      "time": "Sera",
+      "title": "Rientro in hotel",
+      "tag": "HOTEL",
+      "text": "Si torna all'EVEN Hotel. Di sera, se siete stanchi, metro o taxi.",
+      "address": "EVEN Hotel Times Square South, 321 W 35th St, New York, NY 10001",
+      "lat": 40.7535,
+      "lon": -73.9939,
+      "mapQuery": "EVEN Hotel New York Times Square South, 321 W 35th St"
     }
   ],
   "links": [
@@ -151,10 +171,17 @@
     },
     {
       "mode": "metro",
-      "line": "2/3 + 7 fino a 34 St-Hudson Yards",
-      "distanceKm": 8.7,
-      "minutes": 34,
-      "note": "Verso High Line"
+      "line": "2/3 da Central Park North a 34 St-Penn Station",
+      "distanceKm": 6.9,
+      "minutes": 25,
+      "note": "Verso l'hotel"
+    },
+    {
+      "mode": "a piedi",
+      "line": null,
+      "distanceKm": 1.0,
+      "minutes": 13,
+      "note": "Verso la High Line"
     },
     {
       "mode": "a piedi",
@@ -169,6 +196,13 @@
       "distanceKm": 0.5,
       "minutes": 7,
       "note": "Verso Chelsea Market"
+    },
+    {
+      "mode": "metro",
+      "line": null,
+      "distanceKm": 2.1,
+      "minutes": 16,
+      "note": "Verso l'hotel"
     }
   ]
 }

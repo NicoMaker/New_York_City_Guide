@@ -15,64 +15,66 @@
       "title": "Atterraggio a JFK 🇺🇸",
       "tag": "LOGISTICA",
       "text": "Metti in conto 45-60 minuti tra controlli e ritiro bagagli. Per il trasferimento in città: AirTrain + subway (~11,50$, 60-75 min) oppure taxi a tariffa fissa (70$ + supplementi, pedaggi e mancia verso Manhattan, ~45-60 min senza traffico). La sera di Capodanno il traffico può essere pesante: se puoi, scegli il treno, ed evita di trascinare i bagagli fino a Times Square — passa prima in hotel.",
-      "address": "John F. Kennedy International Airport, Queens",
+      "address": "John F. Kennedy International Airport, Queens, NY 11430",
       "lat": 40.6413,
       "lon": -73.7781,
       "image": {
         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/JFK_Airport_Terminal_4.jpg?width=900",
         "alt": "Terminal dell'aeroporto JFK di New York"
       },
-      "mapQuery": "JFK+Airport+New+York"
+      "mapQuery": "JFK Airport New York"
     },
     {
       "time": "16:15",
       "title": "Check-in in hotel e cambio rapido",
       "tag": "RIPOSO",
-      "text": "Lascia i bagagli, cambiati e vestiti a strati: le ore in strada a Times Square si passano quasi sempre sotto zero e senza possibilità di rientrare in hotel. Porta guanti, berretto, scaldamani e scarpe comode — niente zaini grandi né ombrelli, non sono ammessi nell'area transennata.",
-      "address": "Hotel a Midtown Manhattan",
-      "lat": 40.7549,
-      "lon": -73.984
+      "text": "Check-in dalle 15:00, check-out entro le 11:00. Lascia i bagagli, cambiati e vestiti a strati: le ore in strada a Times Square si passano quasi sempre sotto zero e senza possibilità di rientrare in hotel. Porta guanti, berretto, scaldamani e scarpe comode — niente zaini grandi né ombrelli, non sono ammessi nell'area transennata.",
+      "address": "EVEN Hotel Times Square South, 321 W 35th St, New York, NY 10001",
+      "lat": 40.7535,
+      "lon": -73.9939,
+      "mapQuery": "EVEN Hotel New York Times Square South, 321 W 35th St"
     },
     {
       "time": "18:30",
       "title": "Times Square: raggiungere il perimetro della Ball",
       "tag": "🇺🇸 CAPODANNO",
       "text": "I recinti più vicini al palco (43a-47a strada) sono ormai chiusi a quest'ora, ma la polizia continua ad aprire nuovi settori più a nord e sull'Avenue of the Americas man mano che si liberano posti: mettiti in coda a uno dei varchi di ingresso e sii paziente, ci vorranno controlli di sicurezza. Da qualunque punto dell'area transennata la sfera di cristallo e i maxischermi si vedono comunque bene. Se i varchi risultano già saturi, in alternativa puoi restare sul perimetro esterno lungo Broadway o la 7th Avenue, tra la folla che segue l'evento dai marciapiedi liberi.",
-      "address": "Times Square, Manhattan",
+      "address": "Times Square, Broadway e 7th Ave, tra W 42nd e W 47th St",
       "lat": 40.758,
       "lon": -73.9855,
       "image": {
         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Times_Square_New_Year%27s_Eve_2014_crowd.jpg?width=900",
         "alt": "Folla a Times Square la notte di Capodanno"
       },
-      "mapQuery": "Times+Square+New+York"
+      "mapQuery": "Times Square New York"
     },
     {
       "time": "19:00",
       "title": "Cena veloce da asporto prima di entrare nei recinti",
       "tag": "CIBO",
       "text": "Una volta dentro un recinto non si può più uscire né rientrare fino a mezzanotte passata, e non ci sono bagni: mangia qualcosa di semplice prima di entrare (pizza al trancio, bagel, hot dog di strada) e usa il bagno di un locale nei dintorni. Porta con te solo acqua e snack in tasca.",
-      "address": "Dintorni di Times Square, Manhattan"
+      "address": "Intorno a Times Square, W 42nd-47th St",
+      "mapQuery": "Intorno a Times Square, W 42nd-47th St"
     },
     {
       "time": "23:00",
       "title": "L'attesa nel recinto: musica e conto alla rovescia",
       "tag": "CONSIGLIO",
       "text": "Nell'ultima ora prima di mezzanotte i maxischermi trasmettono musica dal vivo e interviste in attesa del countdown: è il momento più freddo e affollato, ma anche il più scenografico. Se il freddo o la folla diventano un problema, ricorda che l'esperienza \"da fuori\" resta comunque valida: alcuni bar e rooftop con vista sulla piazza (prenotabili solo con largo anticipo) permettono di vedere la Ball scendere al caldo.",
-      "address": "Times Square, Manhattan",
+      "address": "Times Square, Broadway e 7th Ave, tra W 42nd e W 47th St",
       "lat": 40.758,
       "lon": -73.9855,
-      "mapQuery": "Times+Square+New+York"
+      "mapQuery": "Times Square New York"
     },
     {
       "time": "00:00",
       "title": "🇺🇸 Mezzanotte: la Ball scende su Times Square",
       "tag": "🇺🇸 CAPODANNO",
       "text": "La celebre sfera di cristallo scende lungo l'asta per 60 secondi tra coriandoli e fuochi d'artificio: è il momento clou dell'intero viaggio. Dopo il countdown l'uscita dall'area è lenta e ordinata — la polizia rilascia la folla a ondate per evitare ressa, quindi mettici pazienza e segui le indicazioni degli agenti per tornare verso l'hotel.",
-      "address": "Times Square, Manhattan",
+      "address": "Times Square, Broadway e 7th Ave, tra W 42nd e W 47th St",
       "lat": 40.758,
       "lon": -73.9855,
-      "mapQuery": "Times+Square+New+York",
+      "mapQuery": "Times Square New York",
       "image": {
         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Times_Square_ball.jpg?width=900",
         "alt": "La sfera di cristallo di Times Square che scende a mezzanotte"
@@ -90,9 +92,9 @@
     {
       "mode": "a piedi",
       "line": null,
-      "distanceKm": 1.4,
-      "minutes": 18,
-      "note": "Dall'hotel a Midtown verso Times Square"
+      "distanceKm": 1.1,
+      "minutes": 15,
+      "note": "Dall'hotel a Times Square"
     },
     {
       "mode": "a piedi",

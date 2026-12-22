@@ -3,6 +3,10 @@
   "lead": "Tutto quello che serve sapere prima di partire, in una pagina sola.",
   "cards": [
     {
+      "title": "Il nostro hotel",
+      "text": "EVEN Hotel Times Square South, 321 W 35th St, New York, NY 10001. Check-in dalle 15:00, check-out entro le 11:00."
+    },
+    {
       "title": "Da fare SUBITO",
       "text": "Comprare: traghetto Statua/Ellis (2/1), volo in elicottero (2/1, ore 16:00), Broadway (2/1), tour del Concorde (4/1). Verificare gli orari del 1° gennaio."
     },
@@ -30,23 +34,5 @@
       "title": "Cosa assaggiare 🇺🇸",
       "text": "Bagel con cream cheese a colazione, una fetta di pizza newyorkese piegata a metà, un pastrami sandwich, un pretzel caldo da un carretto, cioccolata calda dopo una giornata fredda in giro."
     }
-  ],
-  "packing": {
-    "title": "Checklist bagaglio inverno NYC 🇺🇸",
-    "sub": "Tocca una voce per segnarla come fatta — il progresso si aggiorna in tempo reale.",
-    "items": [
-      "Piumino / cappotto invernale",
-      "Guanti e sciarpa",
-      "Berretto",
-      "Scarpe impermeabili",
-      "Maglioni / strati termici",
-      "Documenti + ESTA/visto",
-      "Adattatore per prese USA",
-      "Carta contactless per OMNY",
-      "Prenotazioni stampate/salvate",
-      "Power bank",
-      "Crema idratante (aria secca da riscaldamento)",
-      "Zaino pieghevole per le giornate in giro"
-    ]
-  }
+  ]
 }

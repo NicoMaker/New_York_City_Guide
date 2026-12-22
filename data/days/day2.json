@@ -15,48 +15,51 @@
       "title": "Uscita dall'albergo",
       "tag": "LOGISTICA",
       "text": "Si esce presto: metro verso South Ferry / Bowling Green per i controlli di sicurezza prima del traghetto. Porta documenti, guanti e i biglietti.",
-      "address": "Hotel"
+      "address": "EVEN Hotel Times Square South, 321 W 35th St, New York, NY 10001",
+      "lat": 40.7535,
+      "lon": -73.9939,
+      "mapQuery": "EVEN Hotel New York Times Square South, 321 W 35th St"
     },
     {
       "time": "09:00",
       "title": "Battery Park — imbarco per Liberty Island",
       "tag": "DA COMPRARE",
       "text": "ATTENZIONE: il traghetto NON è tra le 5 attrazioni CityPASS prenotate, il biglietto va comprato a parte sul sito Statue City Cruises. Arriva presto per i controlli; partenza prevista alle 10:00 (verifica l'orario invernale).",
-      "address": "Battery Park, State St, Manhattan",
+      "address": "Battery Place e State St",
       "lat": 40.7033,
       "lon": -74.017,
-      "mapQuery": "Battery+Park+Statue+Cruises+New+York"
+      "mapQuery": "Battery Park Statue Cruises New York"
     },
     {
       "time": "10:20",
       "title": "Statua della Libertà",
       "tag": "ICONA",
       "text": "Giro breve intorno al basamento: hai il Museo dell'11 settembre alle 13:30.",
-      "address": "Liberty Island",
+      "address": "Liberty Island (traghetto da Battery Park)",
       "lat": 40.6892,
       "lon": -74.0445,
       "image": {
         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Statue_of_Liberty_7.jpg?width=900",
         "alt": "Statua della Libertà vista dal basso"
       },
-      "mapQuery": "Statue+of+Liberty+National+Monument"
+      "mapQuery": "Statue of Liberty National Monument"
     },
     {
       "time": "11:20",
       "title": "Ellis Island — Museo dell'Immigrazione",
       "tag": "STORIA",
       "text": "Visita breve (massimo 45 minuti) e traghetto entro le 12:15. Se c'è coda o ritardo, resta a bordo e salta Ellis Island.",
-      "address": "Ellis Island",
+      "address": "Ellis Island (traghetto da Battery Park)",
       "lat": 40.6993,
       "lon": -74.0413,
-      "mapQuery": "Ellis+Island"
+      "mapQuery": "Ellis Island"
     },
     {
       "time": "12:45",
       "title": "Pranzo veloce a Bowling Green",
       "tag": "CIBO",
       "text": "Qualcosa da asporto, poi a piedi al Memoriale.",
-      "address": "Bowling Green",
+      "address": "Broadway e Whitehall St",
       "lat": 40.7049,
       "lon": -74.0137
     },
@@ -65,17 +68,17 @@
       "title": "9/11 Memorial & Museum",
       "tag": "PRENOTATO CITYPASS",
       "text": "Biglietto prenotato: sabato 2 gennaio, 13:30. Conta circa un'ora e mezza.",
-      "address": "180 Greenwich St, Manhattan",
+      "address": "180 Greenwich St",
       "lat": 40.7115,
       "lon": -74.0134,
-      "mapQuery": "9/11+Memorial+Museum+New+York"
+      "mapQuery": "9/11 Memorial Museum New York"
     },
     {
       "time": "15:00",
       "title": "Wall Street e il deposito dell'oro (esterno)",
       "tag": "FINANZA",
       "text": "Charging Bull, Federal Hall, Borsa e la Federal Reserve di 33 Liberty St. I tour pubblici del caveau dell'oro risultano sospesi, e comunque non si facevano nei weekend: si vede solo da fuori.",
-      "address": "33 Liberty St",
+      "address": "33 Liberty St e Wall St",
       "lat": 40.7087,
       "lon": -74.0087,
       "mapQuery": "Federal Reserve Bank of New York"
@@ -85,7 +88,7 @@
       "title": "Volo in elicottero (decollo 16:00)",
       "tag": "DA CONFERMARE",
       "text": "Controlla sulla prenotazione eliporto, orario di presentazione (di solito 30 minuti prima) e documenti richiesti. Qui è indicato il Downtown Manhattan Heliport, Pier 6: conferma che sia quello giusto. Se non hai ancora prenotato, fallo subito.",
-      "address": "Downtown Manhattan Heliport, Pier 6",
+      "address": "6 East River Piers, South St (da confermare)",
       "lat": 40.7012,
       "lon": -74.009,
       "mapQuery": "Downtown Manhattan Heliport"
@@ -95,47 +98,57 @@
       "title": "Ponte di Brooklyn a piedi, con le luci",
       "tag": "VISTA",
       "text": "Spostato dopo il volo: sarà il crepuscolo, con la città illuminata. 25-35 minuti di camminata, tira vento.",
-      "address": "Brooklyn Bridge, accesso lato Manhattan: Park Row / City Hall",
+      "address": "Ingresso pedonale: Park Row e Centre St",
       "lat": 40.7128,
       "lon": -74.006,
       "image": {
         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Brooklyn_Bridge_Manhattan.jpg?width=900",
         "alt": "Ponte di Brooklyn con lo skyline di Manhattan"
       },
-      "mapQuery": "Brooklyn+Bridge+pedestrian+entrance"
+      "mapQuery": "Brooklyn Bridge pedestrian entrance"
     },
     {
       "time": "18:00",
       "title": "DUMBO, Brooklyn — cena con vista skyline",
       "tag": "CIBO & VISTA",
       "text": "Cena con vista. Riparti entro le 19:10 per Broadway.",
-      "address": "Washington St / Water St, DUMBO, Brooklyn",
+      "address": "Washington St e Water St, Brooklyn",
       "lat": 40.7033,
       "lon": -73.9903,
       "image": {
         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Washington_Street%2C_Dumbo%2C_Brooklyn.jpg?width=900",
         "alt": "Washington Street a DUMBO con il Manhattan Bridge sullo sfondo"
       },
-      "mapQuery": "DUMBO+Brooklyn+Washington+Street"
+      "mapQuery": "DUMBO Brooklyn Washington Street"
     },
     {
       "time": "20:00",
       "title": "Spettacolo a Broadway",
       "tag": "DA COMPRARE",
       "text": "Scegli lo spettacolo e compra il biglietto. Controlla l'orario esatto: se inizia alle 19:00, cena dopo lo spettacolo.",
-      "address": "Theater District, Times Square",
+      "address": "Theater District, W 41st-54th St (dipende dal teatro)",
       "lat": 40.759,
       "lon": -73.9845,
       "mapQuery": "Broadway Theater District"
+    },
+    {
+      "time": "Sera",
+      "title": "Rientro in hotel",
+      "tag": "HOTEL",
+      "text": "Si torna all'EVEN Hotel. Di sera, se siete stanchi, metro o taxi.",
+      "address": "EVEN Hotel Times Square South, 321 W 35th St, New York, NY 10001",
+      "lat": 40.7535,
+      "lon": -73.9939,
+      "mapQuery": "EVEN Hotel New York Times Square South, 321 W 35th St"
     }
   ],
   "links": [
     {
       "mode": "metro",
-      "line": "1 o 4/5 verso South Ferry / Bowling Green",
-      "distanceKm": 7,
-      "minutes": 30,
-      "note": "Verso Battery Park — imbarco per Liberty Island"
+      "line": "1 da 34 St-Penn Station a South Ferry",
+      "distanceKm": 7.7,
+      "minutes": 25,
+      "note": "Verso Battery Park"
     },
     {
       "mode": "traghetto",
@@ -199,6 +212,13 @@
       "distanceKm": 7.5,
       "minutes": 40,
       "note": "Verso Spettacolo a Broadway"
+    },
+    {
+      "mode": "a piedi",
+      "line": null,
+      "distanceKm": 1.3,
+      "minutes": 17,
+      "note": "Verso l'hotel"
     }
   ]
 }

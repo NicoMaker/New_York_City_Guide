@@ -1,6 +1,6 @@
 // ==========================================================================
 // interactions.js — comportamenti dopo il rendering: apertura/chiusura
-// delle tappe, progresso checklist bagaglio, pulsante "torna su".
+// delle tappe, pulsante "torna su".
 // ==========================================================================
 
 /** Apre o chiude una tappa; la mappa viene caricata solo alla prima apertura */
@@ -21,44 +21,6 @@ export function bindStopToggles(root) {
       openStop(stop, !stop.classList.contains("open"));
     });
   });
-}
-
-const PACKING_KEY = "nyc-packing";
-
-export function bindPackingChecklist() {
-  const list = document.getElementById("packingList");
-  const bar = document.getElementById("packingBar");
-  if (!list || !bar) return;
-
-  const items = [...list.querySelectorAll("button")];
-  let saved = [];
-  try {
-    saved = JSON.parse(localStorage.getItem(PACKING_KEY)) || [];
-  } catch {}
-
-  function update() {
-    const done = items.filter((b) => b.classList.contains("checked"));
-    bar.style.width = `${(done.length / items.length) * 100}%`;
-    items.forEach((b) =>
-      b.setAttribute("aria-pressed", String(b.classList.contains("checked"))),
-    );
-    try {
-      localStorage.setItem(
-        PACKING_KEY,
-        JSON.stringify(done.map((b) => b.textContent.trim())),
-      );
-    } catch {}
-  }
-
-  items.forEach((b) => {
-    b.classList.toggle("checked", saved.includes(b.textContent.trim()));
-    b.addEventListener("click", () => {
-      b.classList.toggle("checked");
-      update();
-    });
-  });
-
-  update();
 }
 
 export function bindTopButton() {

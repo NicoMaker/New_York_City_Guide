@@ -15,35 +15,35 @@
       "title": "Greenwich Village & Washington Square Park",
       "tag": "MATTINA LIBERA",
       "text": "Stradine alberate, case in mattoni rossi, il celebre arco di Washington Square. Atmosfera molto diversa da Midtown: qui New York si fa bohémien.",
-      "address": "Washington Square Park, Manhattan",
+      "address": "Washington Square, 5th Ave e Waverly Pl",
       "lat": 40.7308,
       "lon": -73.9973,
       "image": {
         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Washington_Square_Arch_NYC.jpg?width=900",
         "alt": "Arco di Washington Square Park"
       },
-      "mapQuery": "Washington+Square+Park"
+      "mapQuery": "Washington Square Park"
     },
     {
       "time": "10:30",
       "title": "SoHo — shopping e street art",
       "tag": "MATTINA LIBERA",
       "text": "Palazzi in ghisa ottocenteschi, negozi di design e boutique. Ottimo posto per gli ultimi regali senza il caos della Quinta Strada.",
-      "address": "SoHo, Manhattan",
+      "address": "Prince St e Broadway",
       "lat": 40.7233,
       "lon": -74.003,
       "image": {
         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Soho_Cast_Iron_Historic_District_(51).JPG?width=900",
         "alt": "Palazzi in ghisa di SoHo"
       },
-      "mapQuery": "SoHo+Cast+Iron+Historic+District"
+      "mapQuery": "SoHo Cast Iron Historic District"
     },
     {
       "time": "11:45",
       "title": "Central Park sud (da confermare) e pranzo",
       "tag": "DA CONFERMARE",
       "text": "Nell'appunto a mano dopo \"SoHo +\" c'è una parola poco leggibile, interpretata come Central Park. Se era altro, salta e pranza in zona.",
-      "address": "Central Park South",
+      "address": "Central Park South (W 59th St)",
       "lat": 40.766,
       "lon": -73.976,
       "mapQuery": "Central Park South"
@@ -53,7 +53,7 @@
       "title": "Museo Intrepid e Concorde",
       "tag": "PRENOTATO CITYPASS",
       "text": "Biglietto prenotato: lunedì 4 gennaio, 13:30 (ultimo ingresso 16:00, chiusura 17:00). Il Concorde G-BOAD si visita con tour privato a pagamento, non incluso nell'ingresso: prenotalo a parte.",
-      "address": "Pier 86, W 46th St (Concorde: 640 W 46th St)",
+      "address": "Pier 86, W 46th St e 12th Ave (Concorde: 640 W 46th St)",
       "lat": 40.7645,
       "lon": -73.9996,
       "mapQuery": "Concorde G-BOAD, 640 W 46th St, New York",
@@ -67,7 +67,7 @@
       "title": "Pier 78 — Hudson River Park",
       "tag": "LUNGOFIUME",
       "text": "Molo delle crociere NY Waterway, pochi minuti dall'Intrepid. La crociera da 80 minuti (circa 35$) non sta nel programma prima dell'Empire State: qui è prevista solo la sosta.",
-      "address": "455 12th Ave",
+      "address": "455 12th Ave, altezza W 38th St",
       "lat": 40.7596,
       "lon": -74.0036,
       "mapQuery": "Pier 78 at Hudson River Park, 455 12th Ave, New York"
@@ -77,14 +77,14 @@
       "title": "Empire State Building",
       "tag": "PRENOTATO CITYPASS",
       "text": "Biglietto prenotato: lunedì 4 gennaio, 16:30. Vedrai il tramonto e le luci della città. Parti dal Pier 78 entro le 15:45.",
-      "address": "20 W 34th St, Manhattan",
+      "address": "20 W 34th St",
       "lat": 40.7484,
       "lon": -73.9857,
       "image": {
         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Empire_State_Building_%28aerial_view%29.jpg?width=900",
         "alt": "Empire State Building visto dall'alto"
       },
-      "mapQuery": "Empire+State+Building"
+      "mapQuery": "Empire State Building"
     },
     {
       "time": "17:45",
@@ -101,10 +101,20 @@
       "title": "Cena a Koreatown",
       "tag": "CIBO",
       "text": "Una via di ristoranti coreani tra Fifth Avenue e Broadway, comoda per scaldarsi.",
-      "address": "W 32nd St",
+      "address": "W 32nd St, tra 5th Ave e Broadway",
       "lat": 40.7477,
       "lon": -73.9869,
       "mapQuery": "Koreatown W 32nd St New York"
+    },
+    {
+      "time": "Sera",
+      "title": "Rientro in hotel",
+      "tag": "HOTEL",
+      "text": "Si torna all'EVEN Hotel. Di sera, se siete stanchi, metro o taxi.",
+      "address": "EVEN Hotel Times Square South, 321 W 35th St, New York, NY 10001",
+      "lat": 40.7535,
+      "lon": -73.9939,
+      "mapQuery": "EVEN Hotel New York Times Square South, 321 W 35th St"
     }
   ],
   "links": [
@@ -156,6 +166,13 @@
       "distanceKm": 0.5,
       "minutes": 7,
       "note": "Verso Cena a Koreatown"
+    },
+    {
+      "mode": "a piedi",
+      "line": null,
+      "distanceKm": 1.1,
+      "minutes": 15,
+      "note": "Verso l'hotel"
     }
   ]
 }

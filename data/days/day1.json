@@ -15,16 +15,17 @@
       "title": "Colazione senza fretta",
       "tag": "CIBO",
       "text": "Partenza lenta dopo il Capodanno. Poi dall'hotel si va a Bryant Park a piedi (circa 20 minuti).",
-      "address": "Vicino all'hotel",
-      "lat": 40.7549,
-      "lon": -73.984
+      "address": "EVEN Hotel Times Square South, 321 W 35th St, New York, NY 10001",
+      "lat": 40.7535,
+      "lon": -73.9939,
+      "mapQuery": "EVEN Hotel New York Times Square South, 321 W 35th St"
     },
     {
       "time": "10:45",
       "title": "Bryant Park (NYPL solo esterno)",
       "tag": "PASSEGGIATA",
       "text": "La New York Public Library è molto probabilmente chiusa il 1° gennaio: si vede la facciata con i leoni, poi il parco.",
-      "address": "Bryant Park, 42nd St & 6th Ave",
+      "address": "6th Ave, tra W 40th e W 42nd St",
       "lat": 40.7536,
       "lon": -73.9832,
       "mapQuery": "Bryant Park New York"
@@ -34,21 +35,21 @@
       "title": "Grand Central Terminal",
       "tag": "ARCHITETTURA",
       "text": "La grande sala con il soffitto dipinto di costellazioni, gratuita. 7 minuti a piedi da Bryant Park.",
-      "address": "89 E 42nd St, Manhattan",
+      "address": "89 E 42nd St (e Park Ave)",
       "lat": 40.7527,
       "lon": -73.9772,
       "image": {
         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Grand_Central_Station_Main_Concourse_Jan_2006.jpg?width=900",
         "alt": "Sala principale di Grand Central Terminal"
       },
-      "mapQuery": "Grand+Central+Terminal"
+      "mapQuery": "Grand Central Terminal"
     },
     {
       "time": "12:00",
       "title": "Pranzo a Grand Central",
       "tag": "CIBO",
       "text": "Pranzo veloce nel food hall. Parti entro le 12:40: l'Edge ha orario fisso. La linea 7 da Grand Central arriva a 34 St-Hudson Yards.",
-      "address": "Grand Central Terminal",
+      "address": "89 E 42nd St",
       "lat": 40.7527,
       "lon": -73.9772
     },
@@ -57,7 +58,7 @@
       "title": "Edge — ponte di osservazione ed esperienza immersiva",
       "tag": "PRENOTATO CITYPASS",
       "text": "Biglietto prenotato: venerdì 1 gennaio, 13:15. Terrazza sospesa al 100° piano sopra Hudson Yards.",
-      "address": "30 Hudson Yards",
+      "address": "30 Hudson Yards, W 33rd St e 10th Ave",
       "lat": 40.7539,
       "lon": -74.0009,
       "mapQuery": "Edge Hudson Yards",
@@ -71,7 +72,7 @@
       "title": "Vessel e piazza di Hudson Yards",
       "tag": "TAPPA LEGGERA",
       "text": "Proprio sotto l'Edge: la scultura Vessel vista da fuori e i negozi al coperto per scaldarsi. Riparti verso le 15:20.",
-      "address": "20 Hudson Yards",
+      "address": "30 Hudson Yards, W 33rd St e 10th Ave",
       "lat": 40.7538,
       "lon": -74.0022,
       "mapQuery": "Vessel Hudson Yards"
@@ -81,7 +82,7 @@
       "title": "Rockefeller Center e Fifth Avenue",
       "tag": "ICONA",
       "text": "Piazza, pista di pattinaggio e albero (se ancora acceso), poi le vetrine della Quinta Strada.",
-      "address": "45 Rockefeller Plaza",
+      "address": "45 Rockefeller Plaza, 5th Ave tra W 49th e W 50th St",
       "lat": 40.7587,
       "lon": -73.9787,
       "mapQuery": "Rockefeller Center"
@@ -91,7 +92,7 @@
       "title": "Cattedrale di San Patrizio",
       "tag": "CATTEDRALE",
       "text": "Di fronte al Rockefeller Center, ingresso libero, apertura abituale 6:45–20:45. Il 1° gennaio è festa religiosa: durante le messe la visita può essere limitata. Spalle coperte, silenzio.",
-      "address": "Fifth Avenue, tra 50th e 51st St",
+      "address": "5th Ave, tra E 50th e E 51st St",
       "lat": 40.7585,
       "lon": -73.976,
       "mapQuery": "St. Patrick's Cathedral New York",
@@ -105,45 +106,55 @@
       "title": "Top of the Rock",
       "tag": "PRENOTATO CITYPASS",
       "text": "Biglietto prenotato: venerdì 1 gennaio, 17:30. Il sole tramonta verso le 16:40, quindi vedrai la città illuminata. Arriva con un quarto d'ora di anticipo.",
-      "address": "30 Rockefeller Plaza, Manhattan",
+      "address": "30 Rockefeller Plaza (ingresso W 50th St)",
       "lat": 40.7588,
       "lon": -73.9797,
       "image": {
         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Manhattan_from_top_of_the_rock.JPG?width=900",
         "alt": "Vista su Manhattan dal Top of the Rock"
       },
-      "mapQuery": "Top+of+the+Rock"
+      "mapQuery": "Top of the Rock"
     },
     {
       "time": "19:00",
       "title": "Times Square by night",
       "tag": "DA VEDERE",
       "text": "Dieci minuti a piedi dal Rockefeller Center: la piazza senza la ressa del 31.",
-      "address": "Times Square, Manhattan",
+      "address": "Times Square, Broadway e 7th Ave, tra W 42nd e W 47th St",
       "lat": 40.758,
       "lon": -73.9855,
       "image": {
         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Times_Square%2C_New_York_City_%28HDR%29.jpg?width=900",
         "alt": "Times Square di notte con le insegne luminose"
       },
-      "mapQuery": "Times+Square+New+York"
+      "mapQuery": "Times Square New York"
     },
     {
       "time": "19:45",
       "title": "Cena a Hell's Kitchen",
       "tag": "CIBO",
       "text": "Zona con altissima densità di ristoranti di ogni tipo e prezzo, a due passi da Times Square.",
-      "address": "Hell's Kitchen, Manhattan",
+      "address": "9th Ave, tra W 42nd e W 57th St",
       "lat": 40.7638,
       "lon": -73.9918
+    },
+    {
+      "time": "Sera",
+      "title": "Rientro in hotel",
+      "tag": "HOTEL",
+      "text": "Si torna all'EVEN Hotel. Di sera, se siete stanchi, metro o taxi.",
+      "address": "EVEN Hotel Times Square South, 321 W 35th St, New York, NY 10001",
+      "lat": 40.7535,
+      "lon": -73.9939,
+      "mapQuery": "EVEN Hotel New York Times Square South, 321 W 35th St"
     }
   ],
   "links": [
     {
       "mode": "a piedi",
       "line": null,
-      "distanceKm": 1.5,
-      "minutes": 20,
+      "distanceKm": 1.2,
+      "minutes": 16,
       "note": "Verso Bryant Park (NYPL solo esterno)"
     },
     {
@@ -208,6 +219,13 @@
       "distanceKm": 1.1,
       "minutes": 15,
       "note": "Verso Cena a Hell's Kitchen"
+    },
+    {
+      "mode": "a piedi",
+      "line": null,
+      "distanceKm": 1.5,
+      "minutes": 20,
+      "note": "Verso l'hotel"
     }
   ]
 }
