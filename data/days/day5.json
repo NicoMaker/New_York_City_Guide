@@ -8,47 +8,23 @@
     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Grand_Central_Station_Main_Concourse_Jan_2006.jpg?width=1200",
     "alt": "Sala principale di Grand Central Terminal"
   },
-  "summary": "Uscita alle 8:30: Grand Central e Chrysler Building, check-out entro le 11:00, tempo libero e partenza per JFK (volo alle 20:00).",
+  "summary": "Uscita alle 8:30 per colazione, check-out entro le 11:00, tempo libero vicino all'hotel e partenza alle 14:00 per JFK (volo alle 20:00).",
   "stops": [
     {
       "time": "08:30",
-      "title": "Uscita dall'hotel",
+      "title": "Uscita dall'hotel e colazione",
       "tag": "LOGISTICA",
-      "text": "Si esce alle 8:30 con colazione lungo la strada. Prima di uscire, prepara le valigie.",
+      "text": "Si esce alle 8:30 per colazione vicino all'hotel. Niente giri lontani: oggi si parte.",
       "address": "EVEN Hotel Times Square South, 321 W 35th St, New York, NY 10001",
       "lat": 40.7535,
       "lon": -73.9939,
       "mapQuery": "EVEN Hotel New York Times Square South, 321 W 35th St"
     },
     {
-      "time": "09:10",
-      "title": "Grand Central Terminal",
-      "tag": "ARCHITETTURA",
-      "text": "La grande sala con il soffitto a volta blu dipinto di costellazioni è gratuita e a due passi da Midtown. Da fuori, bella vista sul Chrysler Building.",
-      "address": "89 E 42nd St (e Park Ave)",
-      "lat": 40.7527,
-      "lon": -73.9772,
-      "image": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Grand_Central_Station_Main_Concourse_Jan_2006.jpg?width=900",
-        "alt": "Sala principale di Grand Central Terminal"
-      },
-      "mapQuery": "Grand Central Terminal"
-    },
-    {
-      "time": "09:50",
-      "title": "Chrysler Building e Tudor City",
-      "tag": "TAPPA LEGGERA",
-      "text": "Due passi da Grand Central: l'atrio Art Déco del Chrysler Building e il ponte di Tudor City sulla 42nd Street.",
-      "address": "405 Lexington Ave e E 42nd St",
-      "lat": 40.7516,
-      "lon": -73.9755,
-      "mapQuery": "Chrysler Building"
-    },
-    {
-      "time": "10:45",
+      "time": "10:30",
       "title": "Check-out e deposito bagagli",
       "tag": "LOGISTICA",
-      "text": "Check-out entro le 11:00: lasciate i bagagli in deposito all'hotel.",
+      "text": "Preparate le valigie e fate il check-out entro le 11:00, lasciando i bagagli in deposito.",
       "address": "EVEN Hotel Times Square South, 321 W 35th St, New York, NY 10001",
       "lat": 40.7535,
       "lon": -73.9939,
@@ -56,19 +32,9 @@
     },
     {
       "time": "11:15",
-      "title": "Tempo libero vicino all'hotel",
+      "title": "Tempo libero vicino all'hotel e pranzo",
       "tag": "TEMPO LIBERO",
-      "text": "Ultimi acquisti, un bagel o un pretzel, senza allontanarsi dai bagagli.",
-      "address": "EVEN Hotel Times Square South, 321 W 35th St, New York, NY 10001",
-      "lat": 40.7535,
-      "lon": -73.9939,
-      "mapQuery": "EVEN Hotel New York Times Square South, 321 W 35th St"
-    },
-    {
-      "time": "13:00",
-      "title": "Pranzo leggero",
-      "tag": "CIBO",
-      "text": "Meglio qualcosa di rapido: un deli o un food hall vicino a dove recuperi i bagagli.",
+      "text": "Ultimi acquisti e un pranzo veloce, senza allontanarsi dai bagagli. Alle 14:00 si parte.",
       "address": "EVEN Hotel Times Square South, 321 W 35th St, New York, NY 10001",
       "lat": 40.7535,
       "lon": -73.9939,
@@ -109,47 +75,24 @@
   "links": [
     {
       "mode": "a piedi",
-      "line": "1 2 3 7",
-      "distanceKm": 1.8,
-      "minutes": 24,
-      "note": "Verso Grand Central",
-      "detail": "A piedi 24 min. In metro: Linea 1, 2 o 3: sali a 34 St-Penn Station, direzione Uptown, 1 fermata, scendi a Times Sq-42 St. Cambia: Linea 7: sali a Times Sq-42 St, direzione Flushing, 2 fermate, scendi a Grand Central-42 St."
-    },
-    {
-      "mode": "a piedi",
       "line": null,
-      "distanceKm": 0.2,
-      "minutes": 3,
-      "note": "Verso il Chrysler Building"
-    },
-    {
-      "mode": "a piedi",
-      "line": "7 1 2 3",
-      "distanceKm": 2.0,
-      "minutes": 27,
-      "note": "Rientro in hotel per il check-out",
-      "detail": "Linea 7: sali a Grand Central-42 St, direzione 34 St-Hudson Yards, 2 fermate, scendi a Times Sq-42 St. Cambia: Linea 1, 2 o 3: sali a Times Sq-42 St, direzione Downtown, 1 fermata, scendi a 34 St-Penn Station."
+      "distanceKm": 0,
+      "minutes": 5,
+      "note": "Rientro in hotel"
     },
     {
       "mode": "a piedi",
       "line": null,
       "distanceKm": 0,
       "minutes": 0,
-      "note": "In hotel"
+      "note": "In zona hotel"
     },
     {
       "mode": "a piedi",
       "line": null,
       "distanceKm": 0,
-      "minutes": 0,
-      "note": "In hotel"
-    },
-    {
-      "mode": "a piedi",
-      "line": null,
-      "distanceKm": 0,
-      "minutes": 0,
-      "note": "In hotel"
+      "minutes": 10,
+      "note": "Ritiro bagagli"
     },
     {
       "mode": "AirTrain + Subway A / Taxi",

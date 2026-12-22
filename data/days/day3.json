@@ -8,7 +8,7 @@
     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Harlem_-_Apollo_Theater.jpg?width=1200",
     "alt": "Apollo Theater sulla 125th Street a Harlem"
   },
-  "summary": "Uscita alle 8:30. Mattina ad Harlem, pranzo da Sylvia's e breve giro a Central Park, poi rientro in hotel. Si riparte per High Line, Little Island e Chelsea Market; sera libera.",
+  "summary": "Uscita alle 8:30. Mattina ad Harlem, pranzo da Sylvia's e breve giro a Central Park, poi rientro in hotel. Si riparte per High Line, Little Island e Chelsea Market; la sera la scritta Pepsi-Cola nel Queens.",
   "stops": [
     {
       "time": "08:30",
@@ -126,11 +126,21 @@
       "time": "17:15",
       "title": "Chelsea Market",
       "tag": "AL CALDO",
-      "text": "Mercato coperto (domenica aperto 7:00–22:00): giro tra i banchi, merenda o cena anticipata. Poi serata libera.",
+      "text": "Mercato coperto (domenica aperto 7:00–22:00): giro tra i banchi e cena presto. Riparti verso le 18:00 per il Queens.",
       "address": "75 9th Ave, tra W 15th e W 16th St",
       "lat": 40.7424,
       "lon": -74.0061,
       "mapQuery": "Chelsea Market"
+    },
+    {
+      "time": "18:40",
+      "title": "Insegna Pepsi-Cola nel Queens (Gantry Plaza)",
+      "tag": "VISTA",
+      "text": "La grande scritta rossa sul fiume, illuminata la sera, con lo skyline di Manhattan di fronte. Se sei stanco, si può saltare.",
+      "address": "Gantry Plaza State Park, 4-09 47th Rd, Queens",
+      "lat": 40.7473,
+      "lon": -73.9585,
+      "mapQuery": "Pepsi-Cola Sign Long Island City"
     },
     {
       "time": "Sera",
@@ -219,11 +229,19 @@
     },
     {
       "mode": "metro",
-      "line": "A",
-      "distanceKm": 2.1,
-      "minutes": 16,
+      "line": "A 7",
+      "distanceKm": 7.0,
+      "minutes": 40,
+      "note": "Verso il Queens",
+      "detail": "Linea A: sali a 14 St (8 Av), direzione Uptown, 2 fermate, scendi a 42 St-Port Authority (con C o E sono 3). Cambia: Linea 7 da Times Sq-42 St, direzione Flushing, 3 fermate, scendi a Vernon Blvd-Jackson Av. Poi 10 min a piedi."
+    },
+    {
+      "mode": "metro",
+      "line": "7 1 2 3",
+      "distanceKm": 5.0,
+      "minutes": 35,
       "note": "Verso l'hotel",
-      "detail": "Linea A: sali a 14 St (8 Av), direzione Uptown, 1 fermata, scendi a 34 St-Penn Station. Con la C o la E le fermate sono 2."
+      "detail": "A piedi 10 min fino a Vernon Blvd-Jackson Av. Linea 7: direzione 34 St-Hudson Yards, 3 fermate, scendi a Times Sq-42 St. Cambia: Linea 1, 2 o 3, direzione Downtown, 1 fermata, scendi a 34 St-Penn Station."
     }
   ]
 }
