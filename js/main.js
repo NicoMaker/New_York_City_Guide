@@ -2,6 +2,7 @@
 // main.js — punto di ingresso: carica i JSON e renderizza tutti i
 // componenti della guida (hero, nav, giornate, metro, info pratiche).
 // ==========================================================================
+import { addDayMap } from "./map/map.js";
 import { loadAll } from "./core/data.js";
 import { wikiTitle, wikiPhoto } from "./core/foto.js";
 import { buildLineColorMap } from "./core/utils.js";
@@ -44,18 +45,8 @@ async function init() {
     main.appendChild(section);
   });
 
-  main.querySelectorAll(".stop").forEach(async (el) => {
-    if (el.querySelector(".stop-img")) return;
-    const titolo = el.querySelector(".stop-title").textContent;
-    const src = await wikiPhoto(wikiTitle(titolo));
-    if (!src) return;
-    const img = new Image();
-    img.className = "stop-img";
-    img.alt = titolo;
-    img.loading = "lazy";
-    img.src = src;
-    el.querySelector(".stop-content").appendChild(img);
-  });
+  days.forEach((day) => addDayMap(document.getElementById(day.id), day));
+  loadPhotos(main);
 
   renderTransitSection(transit);
   renderPractical(practical);
@@ -67,3 +58,23 @@ async function init() {
 }
 
 init();
+
+// Sopra l'illustrazione mette la foto vera, solo se si carica davvero
+async function loadPhotos(root) {
+  const tryLoad = async (src) => {
+    if (!src) return false;
+    const probe = new Image();
+    probe.src = src;
+    return probe.decode().then(() => true, () => false);
+  };
+  for (const img of root.querySelectorAll("img[data-title]")) {
+    (async () => {
+      let src = img.dataset.photo;
+      if (!(await tryLoad(src))) {
+        src = await wikiPhoto(wikiTitle(img.dataset.title));
+        if (!(await tryLoad(src))) return;
+      }
+      img.src = src;
+    })();
+  }
+}

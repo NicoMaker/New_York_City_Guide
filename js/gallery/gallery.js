@@ -4,12 +4,12 @@
 // e apre la tappa corrispondente nella timeline sottostante.
 // ==========================================================================
 import { esc, noFlag } from "../core/utils.js";
+import { artFor } from "../core/foto.js";
 import { openStop } from "../interactions/interactions.js";
 
 export function renderDayGallery(day) {
   const withImages = day.stops
-    .map((s, i) => ({ ...s, index: i }))
-    .filter((s) => s.image);
+    .map((s, i) => ({ ...s, index: i }));
 
   if (!withImages.length) return "";
 
@@ -18,7 +18,7 @@ export function renderDayGallery(day) {
       (s) => `
     <button class="gallery-thumb" data-stop-index="${s.index}" data-day="${esc(day.id)}" type="button">
       <span class="gt-time">${esc(s.time)}</span>
-      <img onerror="this.style.display='none'" src="${esc(s.image.src)}" alt="${esc(s.image.alt)}" loading="lazy">
+      <img src="${artFor(s.title)}" data-title="${esc(s.title)}" data-photo="${esc(s.image?.src || "")}" alt="${esc(s.image?.alt || s.title)}">
       <span class="gt-caption">${esc(noFlag(s.title))}</span>
     </button>`,
     )

@@ -8,7 +8,7 @@
     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Hudson%20Yards%20from%20Hudson%20Commons%20%2895131p%29.jpg?width=900",
     "alt": "Hudson Yards"
   },
-  "summary": "Partenza lenta, poi Bryant Park, Grand Central, Edge alle 13:15, Rockefeller Center, Cattedrale di San Patrizio e Top of the Rock alle 17:30. Il MoMA è tolto. Pausa leggera a Hudson Yards dopo l'Edge.",
+  "summary": "Partenza lenta, poi Bryant Park, Grand Central, Edge alle 13:15, Rockefeller Center, Cattedrale di San Patrizio e Top of the Rock alle 17:30. Il MoMA è tolto. Pausa leggera a Hudson Yards dopo l'Edge. In più Radio City e Fifth Avenue con Louis Vuitton.",
   "stops": [
     {
       "time": "10:00",
@@ -88,6 +88,16 @@
       "mapQuery": "Rockefeller Center"
     },
     {
+      "time": "16:10",
+      "title": "Radio City Music Hall (esterno)",
+      "tag": "ICONA",
+      "text": "Il palazzo della radio con la grande insegna al neon sulla 6th Avenue, a due passi dal Rockefeller Center. Si guarda da fuori.",
+      "address": "1260 6th Ave",
+      "lat": 40.76,
+      "lon": -73.98,
+      "mapQuery": "Radio City Music Hall"
+    },
+    {
       "time": "16:30",
       "title": "Cattedrale di San Patrizio",
       "tag": "CATTEDRALE",
@@ -100,6 +110,16 @@
         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/2016%20St.%20Patrick%27s%20Cathedral%20-%20Manhattan%2002.JPG?width=900",
         "alt": "Facciata della Cattedrale di San Patrizio"
       }
+    },
+    {
+      "time": "16:55",
+      "title": "Fifth Avenue, le grandi firme e Louis Vuitton",
+      "tag": "SHOPPING",
+      "text": "La via delle grandi firme: si sale fino alla 57th St per il palazzo di Louis Vuitton, che durante i lavori è stato rivestito come una pila di bauli giganti. Solo una foto: alle 17:05 si torna indietro per il Top of the Rock.",
+      "address": "5th Ave e E 57th St",
+      "lat": 40.7627,
+      "lon": -73.9741,
+      "mapQuery": "Louis Vuitton 1 East 57th Street New York"
     },
     {
       "time": "17:30",
@@ -197,13 +217,27 @@
       "line": null,
       "distanceKm": 0.3,
       "minutes": 4,
-      "note": "Verso Cattedrale di San Patrizio"
+      "note": "Verso Radio City Music Hall (esterno)"
     },
     {
       "mode": "a piedi",
       "line": null,
       "distanceKm": 0.4,
-      "minutes": 5,
+      "minutes": 6,
+      "note": "Verso Cattedrale di San Patrizio"
+    },
+    {
+      "mode": "a piedi",
+      "line": null,
+      "distanceKm": 0.6,
+      "minutes": 8,
+      "note": "Verso Fifth Avenue, le grandi firme e Louis Vuitton"
+    },
+    {
+      "mode": "a piedi",
+      "line": null,
+      "distanceKm": 0.7,
+      "minutes": 9,
       "note": "Verso Top of the Rock"
     },
     {

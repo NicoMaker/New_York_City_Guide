@@ -12,6 +12,7 @@ import {
   modeIcon,
   fmtDistance,
 } from "../core/utils.js";
+import { artFor } from "../core/foto.js";
 
 export function renderStop(stop, index, lineColorMap) {
   const mapsUrl = googleMapsLink(stop);
@@ -30,9 +31,7 @@ export function renderStop(stop, index, lineColorMap) {
     ? `<iframe class="osm-embed" loading="lazy" data-src="${osmEmbedUrl(stop.lat, stop.lon)}" title="Mappa OpenStreetMap — ${esc(stop.title)}"></iframe>`
     : "";
 
-  const imgHTML = stop.image
-    ? `<img onerror="this.style.display='none'" class="stop-img" src="${esc(stop.image.src)}" alt="${esc(stop.image.alt)}" loading="lazy">`
-    : "";
+  const imgHTML = `<img class="stop-img" src="${artFor(stop.title)}" data-title="${esc(stop.title)}" data-photo="${esc(stop.image?.src || "")}" alt="${esc(stop.image?.alt || stop.title)}">`;
 
   const noteClass = stop.tag === "ATTENZIONE ORARI" ? " note" : "";
   const midnightClass = stop.time === "00:00" ? " is-midnight" : "";

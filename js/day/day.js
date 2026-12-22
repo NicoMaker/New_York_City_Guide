@@ -3,6 +3,7 @@
 // intestazione, banner, riepilogo, galleria scrollabile, timeline con
 // tappe e connettori "come arrivare" tra una tappa e l'altra.
 // ==========================================================================
+import { artFor } from "../core/foto.js";
 import { esc, noFlag } from "../core/utils.js";
 import { renderDayGallery } from "../gallery/gallery.js";
 import { renderStop, renderConnector } from "../stop/stop.js";
@@ -35,7 +36,7 @@ export function renderDaySection(day, lineColorMap) {
       <div class="day-date">${esc(day.date)}</div>
     </div>
     <div class="day-banner-wrap">
-      <img onerror="this.style.display='none'" src="${esc(day.banner.src)}" alt="${esc(day.banner.alt)}" loading="lazy">
+      <img src="${artFor(day.title)}" data-title="${esc(day.title)}" data-photo="${esc(day.banner.src)}" alt="${esc(day.banner.alt)}" loading="lazy">
     </div>
     <p class="day-summary">${esc(day.summary)}</p>
     ${renderDayGallery(day)}
