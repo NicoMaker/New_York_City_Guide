@@ -8,7 +8,7 @@
     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Grand_Central_Station_Main_Concourse_Jan_2006.jpg?width=1200",
     "alt": "Sala principale di Grand Central Terminal"
   },
-  "summary": "Giorno di partenza: Grand Central, l'insegna Pepsi-Cola a Gantry Plaza e poi JFK entro le 17:00 (volo alle 20:00).",
+  "summary": "Giorno di partenza tranquillo: Grand Central, Chrysler Building, un po' di tempo libero vicino all'hotel e poi JFK entro le 17:00 (volo alle 20:00).",
   "stops": [
     {
       "time": "09:00",
@@ -32,23 +32,19 @@
     },
     {
       "time": "10:45",
-      "title": "Pepsi-Cola Sign — Gantry Plaza, Long Island City",
-      "tag": "QUARTIERE EXTRA",
-      "text": "Dalla stazione 42nd St-Bryant Park, il treno 7 porta a Court Sq-23rd St, nel cuore di Long Island City, in circa 10-12 minuti: il modo più rapido per mettere piede nel Queens senza intaccare il programma. Cammina fino a Gantry Plaza State Park: da qui hai una delle viste più belle e meno turistiche sullo skyline di Midtown Manhattan, con le vecchie gru portuali e l'insegna Pepsi-Cola sullo sfondo.",
-      "address": "Gantry Plaza State Park, Long Island City, Queens",
-      "lat": 40.7474,
-      "lon": -73.9586,
-      "image": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Pepsi_Sign_Gantry_Plaza_State_Park.JPG?width=900",
-        "alt": "Insegna Pepsi-Cola a Gantry Plaza State Park, Queens, con lo skyline di Manhattan"
-      },
-      "mapQuery": "Pepsi-Cola Sign, Long Island City"
+      "title": "Chrysler Building e Tudor City",
+      "tag": "TAPPA LEGGERA",
+      "text": "Due passi da Grand Central: l'atrio Art Déco del Chrysler Building e il ponte di Tudor City sulla 42nd Street.",
+      "address": "405 Lexington Ave",
+      "lat": 40.7516,
+      "lon": -73.9755,
+      "mapQuery": "Chrysler Building"
     },
     {
       "time": "11:45",
-      "title": "Rientro a Manhattan e ultimo giro libero",
+      "title": "Tempo libero vicino all'hotel",
       "tag": "TEMPO LIBERO",
-      "text": "Stesso treno 7 in senso opposto verso Manhattan. Tempo per un bagel da asporto, un ultimo pretzel per strada, o una passeggiata senza meta in una zona che ti è piaciuta particolarmente."
+      "text": "Ultimi acquisti, un bagel o un pretzel, senza allontanarsi dai bagagli."
     },
     {
       "time": "13:00",
@@ -66,7 +62,7 @@
       "time": "17:00",
       "title": "In aeroporto — check-in e sicurezza",
       "tag": "OBIETTIVO",
-      "text": "Con 3 ore di anticipo sul volo delle 20:00 hai margine comodo per check-in, controlli di sicurezza e un ultimo caffè al gate. JFK è anch'esso nel Queens: un ultimo saluto al borough esplorato il giorno 3 e rivisto poche ore prima da Gantry Plaza.",
+      "text": "Con 3 ore di anticipo sul volo delle 20:00 hai margine comodo per check-in, controlli di sicurezza e un ultimo caffè al gate.",
       "address": "John F. Kennedy International Airport, Queens",
       "lat": 40.6413,
       "lon": -73.7781
@@ -91,18 +87,18 @@
       "note": "Verso Grand Central"
     },
     {
-      "mode": "metro",
-      "line": "7 fino a Court Sq-23 St",
-      "distanceKm": 5.5,
-      "minutes": 12,
-      "note": "Verso Long Island City, Queens"
+      "mode": "a piedi",
+      "line": null,
+      "distanceKm": 0.2,
+      "minutes": 3,
+      "note": "Verso il Chrysler Building"
     },
     {
-      "mode": "metro",
-      "line": "7 fino a 42 St-Bryant Pk",
-      "distanceKm": 5.5,
-      "minutes": 12,
-      "note": "Ritorno a Manhattan"
+      "mode": "a piedi",
+      "line": null,
+      "distanceKm": 1.0,
+      "minutes": 13,
+      "note": "Rientro verso l'hotel"
     },
     {
       "mode": "a piedi",

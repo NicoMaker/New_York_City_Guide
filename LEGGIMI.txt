@@ -1,4 +1,4 @@
 Guida aggiornata al 22/12/2026.
 Per aprirla: nella cartella esegui  python3 -m http.server  e vai su http://localhost:8000
 (aprendo index.html con doppio clic i dati non si caricano).
-PDF: Guida_New_York_2027.pdf
+PDF: Guida_New_York_2027_USA.pdf (con illustrazioni). Per averlo con le foto: apri Guida_stampabile.html con internet, aspetta le immagini, premi "Stampa / Salva PDF" e scegli "Salva come PDF".

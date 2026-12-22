@@ -8,7 +8,7 @@
     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Harlem_-_Apollo_Theater.jpg?width=1200",
     "alt": "Apollo Theater sulla 125th Street a Harlem"
   },
-  "summary": "Mattina ad Harlem, pranzo da Sylvia's, breve giro a Central Park e pomeriggio libero sulla High Line. Sera libera.",
+  "summary": "Mattina ad Harlem, pranzo da Sylvia's, breve giro a Central Park e pomeriggio libero sulla High Line. Sera libera. Si chiude con Little Island e Chelsea Market.",
   "stops": [
     {
       "time": "09:00",
@@ -91,6 +91,26 @@
         "alt": "Passerella della High Line tra gli edifici"
       },
       "mapQuery": "High Line Hudson Yards"
+    },
+    {
+      "time": "16:30",
+      "title": "Little Island",
+      "tag": "TAPPA LEGGERA",
+      "text": "Piccolo parco sospeso sull'Hudson, gratuito, in fondo alla High Line. Controlla l'orario di gennaio. Con vento forte si può saltare.",
+      "address": "Pier 55, Hudson River Park, W 13th St",
+      "lat": 40.742,
+      "lon": -74.0102,
+      "mapQuery": "Little Island New York"
+    },
+    {
+      "time": "17:15",
+      "title": "Chelsea Market",
+      "tag": "AL CALDO",
+      "text": "Mercato coperto (domenica aperto 7:00–22:00): giro tra i banchi, merenda o cena anticipata. Poi serata libera.",
+      "address": "75 9th Ave",
+      "lat": 40.7424,
+      "lon": -74.0061,
+      "mapQuery": "Chelsea Market"
     }
   ],
   "links": [
@@ -135,6 +155,20 @@
       "distanceKm": 8.7,
       "minutes": 34,
       "note": "Verso High Line"
+    },
+    {
+      "mode": "a piedi",
+      "line": null,
+      "distanceKm": 1.7,
+      "minutes": 23,
+      "note": "Verso Little Island"
+    },
+    {
+      "mode": "a piedi",
+      "line": null,
+      "distanceKm": 0.5,
+      "minutes": 7,
+      "note": "Verso Chelsea Market"
     }
   ]
 }

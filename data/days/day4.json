@@ -8,7 +8,7 @@
     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/NYC_Empire_State_Building.jpg?width=1200",
     "alt": "Empire State Building al tramonto"
   },
-  "summary": "Mattina libera tra Village e SoHo, Intrepid con Concorde alle 13:30, sosta al Pier 78 ed Empire State alle 16:30.",
+  "summary": "Mattina libera tra Village e SoHo, Intrepid con Concorde alle 13:30, sosta al Pier 78 ed Empire State alle 16:30. Serata tranquilla tra Macy's e Koreatown.",
   "stops": [
     {
       "time": "09:00",
@@ -85,6 +85,26 @@
         "alt": "Empire State Building visto dall'alto"
       },
       "mapQuery": "Empire+State+Building"
+    },
+    {
+      "time": "17:45",
+      "title": "Macy's Herald Square",
+      "tag": "TAPPA LEGGERA",
+      "text": "Il grande magazzino storico, a pochi minuti dall'Empire State. Solo un giro, anche senza comprare.",
+      "address": "151 W 34th St",
+      "lat": 40.7508,
+      "lon": -73.9895,
+      "mapQuery": "Macy's Herald Square"
+    },
+    {
+      "time": "18:45",
+      "title": "Cena a Koreatown",
+      "tag": "CIBO",
+      "text": "Una via di ristoranti coreani tra Fifth Avenue e Broadway, comoda per scaldarsi.",
+      "address": "W 32nd St",
+      "lat": 40.7477,
+      "lon": -73.9869,
+      "mapQuery": "Koreatown W 32nd St New York"
     }
   ],
   "links": [
@@ -122,6 +142,20 @@
       "distanceKm": 2.5,
       "minutes": 16,
       "note": "Verso Empire State Building"
+    },
+    {
+      "mode": "a piedi",
+      "line": null,
+      "distanceKm": 0.5,
+      "minutes": 7,
+      "note": "Verso Macy's Herald Square"
+    },
+    {
+      "mode": "a piedi",
+      "line": null,
+      "distanceKm": 0.5,
+      "minutes": 7,
+      "note": "Verso Cena a Koreatown"
     }
   ]
 }
