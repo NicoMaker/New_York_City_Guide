@@ -84,10 +84,11 @@
   "links": [
     {
       "mode": "treno/taxi",
-      "line": "AirTrain + Subway A / Taxi",
+      "line": "E",
       "distanceKm": 26,
       "minutes": 65,
-      "note": "Da JFK all'hotel a Midtown"
+      "note": "Da JFK all'hotel a Midtown",
+      "detail": "Consigliato: AirTrain (rosso o verde secondo la direzione indicata) fino a Jamaica, poi treno LIRR fino a Penn Station (circa 20 min), poi 5 min a piedi. In metro: da Jamaica linea E, direzione World Trade Center, circa 13 fermate, scendi a 34 St-Penn Station."
     },
     {
       "mode": "a piedi",

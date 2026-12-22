@@ -164,17 +164,19 @@
     },
     {
       "mode": "a piedi",
-      "line": null,
+      "line": "2 3",
       "distanceKm": 1.8,
       "minutes": 24,
-      "note": "Verso Central Park — passeggiata breve"
+      "note": "Verso Central Park — passeggiata breve",
+      "detail": "A piedi 24 min. In alternativa: Linea 2 o 3: sali a 125 St (Lenox Av), direzione Downtown, 2 fermate, scendi a Central Park North-110 St."
     },
     {
       "mode": "metro",
-      "line": "2/3 da Central Park North a 34 St-Penn Station",
+      "line": "2 3",
       "distanceKm": 6.9,
       "minutes": 25,
-      "note": "Verso l'hotel"
+      "note": "Verso l'hotel",
+      "detail": "Linea 2 o 3: sali a Central Park North-110 St, direzione Downtown, 4 fermate, scendi a 34 St-Penn Station."
     },
     {
       "mode": "a piedi",
@@ -199,10 +201,15 @@
     },
     {
       "mode": "metro",
-      "line": null,
+      "line": "A",
       "distanceKm": 2.1,
       "minutes": 16,
-      "note": "Verso l'hotel"
+      "note": "Verso l'hotel",
+      "detail": "Linea A: sali a 14 St (8 Av), direzione Uptown, 1 fermata, scendi a 34 St-Penn Station. Con la C o la E le fermate sono 2."
     }
-  ]
+  ],
+  "start": {
+    "line": "A",
+    "detail": "Dall'hotel: Linea A: sali a 34 St-Penn Station, direzione Uptown, 3 fermate, scendi a 125 St. La domenica la B non circola."
+  }
 }

@@ -40,7 +40,7 @@ export function renderDaySection(day, lineColorMap) {
     </div>
     <p class="day-summary">${esc(day.summary)}</p>
     ${renderDayGallery(day)}
-    <div class="timeline">${stopsHTML}</div>
+    <div class="timeline">${day.start ? renderConnector({ ...day.start, mode: "metro", note: "" }, lineColorMap) : ""}${stopsHTML}</div>
   `;
 
   return section;

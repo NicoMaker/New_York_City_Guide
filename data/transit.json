@@ -52,7 +52,7 @@
       ],
       "color": "#FF6319",
       "name": "6th Avenue Line",
-      "note": "Rockefeller Center (47-50 Sts), Herald Square, 125 St lato ovest."
+      "note": "Rockefeller Center (47-50 Sts), Herald Square, 125 St lato ovest. Nel weekend la B non circola e la M non passa da Midtown."
     },
     {
       "codes": [
@@ -61,6 +61,14 @@
       "color": "#A7A9AC",
       "name": "14th Street Line",
       "note": "Attraversa Manhattan su 14th St, utile per Union Square–Meatpacking."
+    },
+    {
+      "codes": [
+        "7"
+      ],
+      "color": "#B933AD",
+      "name": "Flushing Line",
+      "note": "Grand Central, Times Square e 34 St-Hudson Yards (Edge e Vessel)."
     }
   ],
   "airport": {

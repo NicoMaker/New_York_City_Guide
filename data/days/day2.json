@@ -145,10 +145,11 @@
   "links": [
     {
       "mode": "metro",
-      "line": "1 da 34 St-Penn Station a South Ferry",
+      "line": "1",
       "distanceKm": 7.7,
       "minutes": 25,
-      "note": "Verso il traghetto gratis"
+      "note": "Verso il traghetto gratis",
+      "detail": "Linea 1: sali a 34 St-Penn Station, direzione Downtown, South Ferry, 12 fermate, scendi a South Ferry."
     },
     {
       "mode": "a piedi",
@@ -194,10 +195,11 @@
     },
     {
       "mode": "a piedi",
-      "line": null,
+      "line": "4 5",
       "distanceKm": 1.7,
       "minutes": 23,
-      "note": "Verso Ponte di Brooklyn a piedi, con le luci"
+      "note": "Verso Ponte di Brooklyn a piedi, con le luci",
+      "detail": "A piedi 23 min. In alternativa: Linea 4 o 5: sali a Wall St, direzione Uptown, 2 fermate, scendi a Brooklyn Bridge-City Hall."
     },
     {
       "mode": "a piedi",
@@ -208,10 +210,11 @@
     },
     {
       "mode": "metro",
-      "line": "A/C fino a 42 St",
+      "line": "A C",
       "distanceKm": 7.5,
       "minutes": 40,
-      "note": "Verso Spettacolo a Broadway"
+      "note": "Verso Spettacolo a Broadway",
+      "detail": "A piedi circa 10 min fino a High St. Linea A: sali a High St, direzione Uptown, 7 fermate, scendi a 42 St-Port Authority. Con la C le fermate sono 9."
     },
     {
       "mode": "a piedi",

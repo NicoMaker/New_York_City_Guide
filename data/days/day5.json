@@ -99,10 +99,11 @@
   "links": [
     {
       "mode": "a piedi",
-      "line": null,
+      "line": "1 2 3 7",
       "distanceKm": 1.8,
       "minutes": 24,
-      "note": "Verso Grand Central"
+      "note": "Verso Grand Central",
+      "detail": "A piedi 24 min. In metro: Linea 1, 2 o 3: sali a 34 St-Penn Station, direzione Uptown, 1 fermata, scendi a Times Sq-42 St. Cambia: Linea 7: sali a Times Sq-42 St, direzione Flushing, 2 fermate, scendi a Grand Central-42 St."
     },
     {
       "mode": "a piedi",
@@ -113,10 +114,11 @@
     },
     {
       "mode": "a piedi",
-      "line": null,
+      "line": "7 1 2 3",
       "distanceKm": 2.0,
       "minutes": 27,
-      "note": "Rientro verso l'hotel"
+      "note": "Rientro verso l'hotel",
+      "detail": "Linea 7: sali a Grand Central-42 St, direzione 34 St-Hudson Yards, 2 fermate, scendi a Times Sq-42 St. Cambia: Linea 1, 2 o 3: sali a Times Sq-42 St, direzione Downtown, 1 fermata, scendi a 34 St-Penn Station."
     },
     {
       "mode": "a piedi",
@@ -134,10 +136,11 @@
     },
     {
       "mode": "AirTrain + Subway A / Taxi",
-      "line": "AirTrain + Subway A",
+      "line": "E",
       "distanceKm": 26,
       "minutes": 75,
-      "note": "Verso JFK"
+      "note": "Verso JFK",
+      "detail": "Da Penn Station treno LIRR fino a Jamaica (circa 20 min), poi AirTrain per il tuo terminal. In metro: linea E da 34 St-Penn Station, direzione Jamaica Center, circa 13 fermate, scendi a Sutphin Blvd-JFK, poi AirTrain."
     },
     {
       "mode": "attesa in aeroporto",

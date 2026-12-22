@@ -193,10 +193,11 @@
     },
     {
       "mode": "metro",
-      "line": "7 fino a 34 St-Hudson Yards",
+      "line": "7",
       "distanceKm": 2.4,
       "minutes": 20,
-      "note": "Verso Edge — ponte di osservazione ed esperienza immersiva"
+      "note": "Verso Edge — ponte di osservazione ed esperienza immersiva",
+      "detail": "Linea 7: sali a Grand Central-42 St, direzione 34 St-Hudson Yards, 3 fermate, scendi a 34 St-Hudson Yards."
     },
     {
       "mode": "a piedi",
@@ -207,10 +208,11 @@
     },
     {
       "mode": "metro",
-      "line": "7 + B/D/F/M, oppure taxi",
+      "line": "7 D F",
       "distanceKm": 2.7,
       "minutes": 20,
-      "note": "Verso Rockefeller Center e Fifth Avenue"
+      "note": "Verso Rockefeller Center e Fifth Avenue",
+      "detail": "Linea 7: sali a 34 St-Hudson Yards, direzione Flushing, 2 fermate, scendi a 5 Av-Bryant Park. Cambia: Linea D o F: sali a 42 St-Bryant Park, direzione Uptown, 1 fermata, scendi a 47-50 Sts-Rockefeller Ctr."
     },
     {
       "mode": "a piedi",

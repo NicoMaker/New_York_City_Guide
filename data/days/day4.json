@@ -127,10 +127,11 @@
     },
     {
       "mode": "metro",
-      "line": "N/Q/R/W fino a 57 St",
+      "line": "R W",
       "distanceKm": 5.5,
       "minutes": 20,
-      "note": "Verso Central Park sud (da confermare) e pranzo"
+      "note": "Verso Central Park sud (da confermare) e pranzo",
+      "detail": "Linea R o W: sali a Prince St, direzione Uptown, 8 fermate, scendi a 57 St-7 Av."
     },
     {
       "mode": "taxi",
@@ -174,5 +175,9 @@
       "minutes": 15,
       "note": "Verso l'hotel"
     }
-  ]
+  ],
+  "start": {
+    "line": "A C E",
+    "detail": "Dall'hotel: Linea A: sali a 34 St-Penn Station, direzione Downtown, 2 fermate, scendi a W 4 St-Washington Sq. Con la C o la E le fermate sono 3."
+  }
 }

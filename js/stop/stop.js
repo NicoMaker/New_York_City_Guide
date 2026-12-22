@@ -61,13 +61,15 @@ export function renderConnector(link, lineColorMap) {
   if (!link) return "";
   const chips = lineChipsHTML(link.line, lineColorMap);
   const modeLabel = link.line && chips ? "" : link.line ? esc(link.line) : "";
+  const detail = link.detail ? `<span class="sc-note sc-detail">${esc(link.detail)}</span>` : "";
   return `
     <div class="stop-connector">
       <span class="sc-icon">${modeIcon(link.mode)}</span>
       <span class="sc-mode">${esc(link.mode)}</span>
       ${chips}
       ${modeLabel ? `<span class="sc-meta">${modeLabel}</span>` : ""}
-      <span class="sc-meta">${fmtDistance(link.distanceKm)} · ~${link.minutes} min</span>
+      ${link.minutes != null ? `<span class="sc-meta">${fmtDistance(link.distanceKm)} · ~${link.minutes} min</span>` : ""}
       ${link.note ? `<span class="sc-note">${esc(link.note)}</span>` : ""}
+      ${detail}
     </div>`;
 }
