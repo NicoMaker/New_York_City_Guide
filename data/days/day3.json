@@ -8,8 +8,18 @@
     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Harlem_-_Apollo_Theater.jpg?width=1200",
     "alt": "Apollo Theater sulla 125th Street a Harlem"
   },
-  "summary": "Mattina ad Harlem, pranzo da Sylvia's e breve giro a Central Park, poi rientro in hotel. Si riparte per High Line, Little Island e Chelsea Market; sera libera.",
+  "summary": "Uscita alle 8:30. Mattina ad Harlem, pranzo da Sylvia's e breve giro a Central Park, poi rientro in hotel. Si riparte per High Line, Little Island e Chelsea Market; sera libera.",
   "stops": [
+    {
+      "time": "08:30",
+      "title": "Uscita dall'hotel",
+      "tag": "LOGISTICA",
+      "text": "Si esce alle 8:30: metro verso Harlem.",
+      "address": "EVEN Hotel Times Square South, 321 W 35th St, New York, NY 10001",
+      "lat": 40.7535,
+      "lon": -73.9939,
+      "mapQuery": "EVEN Hotel New York Times Square South, 321 W 35th St"
+    },
     {
       "time": "09:00",
       "title": "Arrivo a Harlem — 125th Street",
@@ -135,6 +145,14 @@
   ],
   "links": [
     {
+      "mode": "metro",
+      "line": "A",
+      "distanceKm": 6.0,
+      "minutes": 20,
+      "note": "Verso Arrivo a Harlem — 125th Street",
+      "detail": "Linea A: sali a 34 St-Penn Station, direzione Uptown, 3 fermate, scendi a 125 St. La domenica la B non circola."
+    },
+    {
       "mode": "a piedi",
       "line": null,
       "distanceKm": 0.2,
@@ -207,9 +225,5 @@
       "note": "Verso l'hotel",
       "detail": "Linea A: sali a 14 St (8 Av), direzione Uptown, 1 fermata, scendi a 34 St-Penn Station. Con la C o la E le fermate sono 2."
     }
-  ],
-  "start": {
-    "line": "A",
-    "detail": "Dall'hotel: Linea A: sali a 34 St-Penn Station, direzione Uptown, 3 fermate, scendi a 125 St. La domenica la B non circola."
-  }
+  ]
 }

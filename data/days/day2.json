@@ -8,23 +8,33 @@
     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Statue_of_Liberty%2C_NY.jpg?width=1200",
     "alt": "Statua della Libertà, New York"
   },
-  "summary": "Uscita alle 8:30, traghetto gratis con vista sulla Statua, Toro e zona Wall Street, Memoriale alle 13:30, volo alle 16:00, Ponte di Brooklyn, cena a DUMBO e Broadway. Dopo il Memoriale, l'Oculus da fuori.",
+  "summary": "Uscita alle 8:30, Toro di Wall Street presto, traghetto gratis delle 10:00 con vista sulla Statua, zona Wall Street, Memoriale alle 13:30 e Oculus da fuori, volo alle 16:00, Ponte di Brooklyn, cena a DUMBO e Broadway.",
   "stops": [
     {
       "time": "08:30",
       "title": "Uscita dall'albergo",
       "tag": "LOGISTICA",
-      "text": "Metro verso South Ferry: il terminal del traghetto gratuito è lì. Porta guanti e sciarpa, sull'acqua fa freddo.",
+      "text": "Si esce alle 8:30 in punto: metro verso South Ferry e subito al Toro, prima della coda. Porta guanti e sciarpa.",
       "address": "EVEN Hotel Times Square South, 321 W 35th St, New York, NY 10001",
       "lat": 40.7535,
       "lon": -73.9939,
       "mapQuery": "EVEN Hotel New York Times Square South, 321 W 35th St"
     },
     {
-      "time": "09:30",
+      "time": "09:05",
+      "title": "Toro di Wall Street (Charging Bull)",
+      "tag": "ICONA",
+      "text": "La statua del toro a Bowling Green. Si arriva presto per la foto senza fila (non è garantito). Alle 9:45 si va al traghetto.",
+      "address": "Broadway e Morris St, Bowling Green",
+      "lat": 40.7056,
+      "lon": -74.0134,
+      "mapQuery": "Charging Bull New York"
+    },
+    {
+      "time": "10:00",
       "title": "Traghetto gratis per Staten Island (vista Statua)",
       "tag": "GRATIS",
-      "text": "Staten Island Ferry: non si paga e non serve biglietto. Circa 25 minuti a tratta, si vede la Statua della Libertà dall'acqua, senza scendere a Liberty Island. Sabato: partenza 9:30, a St. George si scende e si riprende quello delle 10:00, rientro verso le 10:25.",
+      "text": "Staten Island Ferry: non si paga e non serve biglietto. Circa 25 minuti a tratta, si vede la Statua della Libertà dall'acqua, senza scendere a Liberty Island. Sabato: partenza 10:00, a St. George si scende e si riprende quello delle 10:30, rientro verso le 10:55.",
       "address": "Whitehall Terminal, 4 South St",
       "lat": 40.7013,
       "lon": -74.0132,
@@ -33,16 +43,6 @@
         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Statue_of_Liberty_7.jpg?width=900",
         "alt": "Statua della Libertà"
       }
-    },
-    {
-      "time": "10:45",
-      "title": "Toro di Wall Street (Charging Bull)",
-      "tag": "ICONA",
-      "text": "La statua del toro a Bowling Green, pochi minuti a piedi dal terminal. Per la foto c'è spesso la fila.",
-      "address": "Broadway e Morris St, Bowling Green",
-      "lat": 40.7056,
-      "lon": -74.0134,
-      "mapQuery": "Charging Bull New York"
     },
     {
       "time": "11:15",
@@ -148,22 +148,22 @@
       "line": "1",
       "distanceKm": 7.7,
       "minutes": 25,
-      "note": "Verso il traghetto gratis",
-      "detail": "Linea 1: sali a 34 St-Penn Station, direzione Downtown, South Ferry, 12 fermate, scendi a South Ferry."
+      "note": "Verso il Toro",
+      "detail": "Linea 1: sali a 34 St-Penn Station, direzione Downtown, South Ferry, 12 fermate, scendi a South Ferry. Poi 5 min a piedi fino al Toro."
     },
     {
       "mode": "a piedi",
       "line": null,
       "distanceKm": 0.6,
       "minutes": 8,
-      "note": "Dopo il rientro, verso il Toro"
+      "note": "Verso il traghetto gratis"
     },
     {
       "mode": "a piedi",
       "line": null,
-      "distanceKm": 0.4,
-      "minutes": 6,
-      "note": "Verso la zona Wall Street"
+      "distanceKm": 0.8,
+      "minutes": 11,
+      "note": "Dopo il rientro, verso la zona Wall Street"
     },
     {
       "mode": "a piedi",

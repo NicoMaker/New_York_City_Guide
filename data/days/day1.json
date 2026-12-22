@@ -8,20 +8,20 @@
     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Hudson%20Yards%20from%20Hudson%20Commons%20%2895131p%29.jpg?width=900",
     "alt": "Hudson Yards"
   },
-  "summary": "Partenza lenta, poi Bryant Park, Grand Central, Edge alle 13:15, Rockefeller Center, Cattedrale di San Patrizio e Top of the Rock alle 17:30. Il MoMA è tolto. Pausa leggera a Hudson Yards dopo l'Edge. In più Radio City e Fifth Avenue con Louis Vuitton.",
+  "summary": "Uscita alle 8:30: Bryant Park, Grand Central, San Patrizio, Fifth Avenue con Louis Vuitton, Radio City e Rockefeller Center al mattino, Edge alle 13:15, pausa in hotel e Top of the Rock alle 17:30.",
   "stops": [
     {
-      "time": "10:00",
-      "title": "Colazione senza fretta",
-      "tag": "CIBO",
-      "text": "Partenza lenta dopo il Capodanno. Poi dall'hotel si va a Bryant Park a piedi (circa 20 minuti).",
+      "time": "08:30",
+      "title": "Uscita dall'hotel",
+      "tag": "LOGISTICA",
+      "text": "Si esce alle 8:30: a piedi verso Bryant Park, con colazione lungo la strada.",
       "address": "EVEN Hotel Times Square South, 321 W 35th St, New York, NY 10001",
       "lat": 40.7535,
       "lon": -73.9939,
       "mapQuery": "EVEN Hotel New York Times Square South, 321 W 35th St"
     },
     {
-      "time": "10:45",
+      "time": "09:00",
       "title": "Bryant Park (NYPL solo esterno)",
       "tag": "PASSEGGIATA",
       "text": "La New York Public Library è molto probabilmente chiusa il 1° gennaio: si vede la facciata con i leoni, poi il parco.",
@@ -31,7 +31,7 @@
       "mapQuery": "Bryant Park New York"
     },
     {
-      "time": "11:15",
+      "time": "09:40",
       "title": "Grand Central Terminal",
       "tag": "ARCHITETTURA",
       "text": "La grande sala con il soffitto dipinto di costellazioni, gratuita. 7 minuti a piedi da Bryant Park.",
@@ -45,13 +45,57 @@
       "mapQuery": "Grand Central Terminal"
     },
     {
-      "time": "12:00",
-      "title": "Pranzo a Grand Central",
+      "time": "10:20",
+      "title": "Cattedrale di San Patrizio",
+      "tag": "CATTEDRALE",
+      "text": "Di fronte al Rockefeller Center, ingresso libero, apertura abituale 6:45–20:45. Il 1° gennaio è festa religiosa: durante le messe la visita può essere limitata. Spalle coperte, silenzio.",
+      "address": "5th Ave, tra E 50th e E 51st St",
+      "lat": 40.7585,
+      "lon": -73.976,
+      "mapQuery": "St. Patrick's Cathedral New York",
+      "image": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/2016%20St.%20Patrick%27s%20Cathedral%20-%20Manhattan%2002.JPG?width=900",
+        "alt": "Facciata della Cattedrale di San Patrizio"
+      }
+    },
+    {
+      "time": "10:50",
+      "title": "Fifth Avenue, le grandi firme e Louis Vuitton",
+      "tag": "SHOPPING",
+      "text": "La via delle grandi firme: si sale fino alla 57th St per il palazzo di Louis Vuitton, che durante i lavori è stato rivestito come una pila di bauli giganti.",
+      "address": "5th Ave e E 57th St",
+      "lat": 40.7627,
+      "lon": -73.9741,
+      "mapQuery": "Louis Vuitton 1 East 57th Street New York"
+    },
+    {
+      "time": "11:20",
+      "title": "Radio City Music Hall (esterno)",
+      "tag": "ICONA",
+      "text": "Il palazzo della radio con la grande insegna al neon sulla 6th Avenue, a due passi dal Rockefeller Center. Si guarda da fuori.",
+      "address": "1260 6th Ave",
+      "lat": 40.76,
+      "lon": -73.98,
+      "mapQuery": "Radio City Music Hall"
+    },
+    {
+      "time": "11:40",
+      "title": "Rockefeller Center e Fifth Avenue",
+      "tag": "ICONA",
+      "text": "Piazza, pista di pattinaggio e albero (se ancora acceso), poi le vetrine della Quinta Strada.",
+      "address": "45 Rockefeller Plaza, 5th Ave tra W 49th e W 50th St",
+      "lat": 40.7587,
+      "lon": -73.9787,
+      "mapQuery": "Rockefeller Center"
+    },
+    {
+      "time": "12:10",
+      "title": "Pranzo veloce al Rockefeller Center",
       "tag": "CIBO",
-      "text": "Pranzo veloce nel food hall. Parti entro le 12:40: l'Edge ha orario fisso. La linea 7 da Grand Central arriva a 34 St-Hudson Yards.",
-      "address": "89 E 42nd St",
-      "lat": 40.7527,
-      "lon": -73.9772
+      "text": "Qualcosa di rapido nei locali del Rockefeller. Parti entro le 12:40: l'Edge ha orario fisso.",
+      "address": "45 Rockefeller Plaza, 5th Ave tra W 49th e W 50th St",
+      "lat": 40.7587,
+      "lon": -73.9787
     },
     {
       "time": "13:15",
@@ -71,7 +115,7 @@
       "time": "14:45",
       "title": "Vessel e piazza di Hudson Yards",
       "tag": "TAPPA LEGGERA",
-      "text": "Proprio sotto l'Edge: la scultura Vessel vista da fuori e i negozi al coperto per scaldarsi. Riparti verso le 15:20.",
+      "text": "Proprio sotto l'Edge: la scultura Vessel vista da fuori e i negozi al coperto per scaldarsi.",
       "address": "30 Hudson Yards, W 33rd St e 10th Ave",
       "lat": 40.7538,
       "lon": -74.0022,
@@ -79,47 +123,13 @@
     },
     {
       "time": "15:45",
-      "title": "Rockefeller Center e Fifth Avenue",
-      "tag": "ICONA",
-      "text": "Piazza, pista di pattinaggio e albero (se ancora acceso), poi le vetrine della Quinta Strada.",
-      "address": "45 Rockefeller Plaza, 5th Ave tra W 49th e W 50th St",
-      "lat": 40.7587,
-      "lon": -73.9787,
-      "mapQuery": "Rockefeller Center"
-    },
-    {
-      "time": "16:10",
-      "title": "Radio City Music Hall (esterno)",
-      "tag": "ICONA",
-      "text": "Il palazzo della radio con la grande insegna al neon sulla 6th Avenue, a due passi dal Rockefeller Center. Si guarda da fuori.",
-      "address": "1260 6th Ave",
-      "lat": 40.76,
-      "lon": -73.98,
-      "mapQuery": "Radio City Music Hall"
-    },
-    {
-      "time": "16:30",
-      "title": "Cattedrale di San Patrizio",
-      "tag": "CATTEDRALE",
-      "text": "Di fronte al Rockefeller Center, ingresso libero, apertura abituale 6:45–20:45. Il 1° gennaio è festa religiosa: durante le messe la visita può essere limitata. Spalle coperte, silenzio.",
-      "address": "5th Ave, tra E 50th e E 51st St",
-      "lat": 40.7585,
-      "lon": -73.976,
-      "mapQuery": "St. Patrick's Cathedral New York",
-      "image": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/2016%20St.%20Patrick%27s%20Cathedral%20-%20Manhattan%2002.JPG?width=900",
-        "alt": "Facciata della Cattedrale di San Patrizio"
-      }
-    },
-    {
-      "time": "16:55",
-      "title": "Fifth Avenue, le grandi firme e Louis Vuitton",
-      "tag": "SHOPPING",
-      "text": "La via delle grandi firme: si sale fino alla 57th St per il palazzo di Louis Vuitton, che durante i lavori è stato rivestito come una pila di bauli giganti. Solo una foto: alle 17:05 si torna indietro per il Top of the Rock.",
-      "address": "5th Ave e E 57th St",
-      "lat": 40.7627,
-      "lon": -73.9741,
-      "mapQuery": "Louis Vuitton 1 East 57th Street New York"
+      "title": "Pausa in hotel",
+      "tag": "HOTEL",
+      "text": "Si torna a piedi a scaldarsi. Riparti alle 16:45 per il Top of the Rock.",
+      "address": "EVEN Hotel Times Square South, 321 W 35th St, New York, NY 10001",
+      "lat": 40.7535,
+      "lon": -73.9939,
+      "mapQuery": "EVEN Hotel New York Times Square South, 321 W 35th St"
     },
     {
       "time": "17:30",
@@ -175,86 +185,93 @@
       "line": null,
       "distanceKm": 1.2,
       "minutes": 16,
-      "note": "Verso Bryant Park (NYPL solo esterno)"
+      "note": "Verso Bryant Park"
     },
     {
       "mode": "a piedi",
       "line": null,
       "distanceKm": 0.5,
       "minutes": 7,
-      "note": "Verso Grand Central Terminal"
+      "note": "Verso Grand Central"
     },
     {
       "mode": "a piedi",
       "line": null,
-      "distanceKm": 0,
-      "minutes": 2,
-      "note": "Verso Pranzo a Grand Central"
-    },
-    {
-      "mode": "metro",
-      "line": "7",
-      "distanceKm": 2.4,
-      "minutes": 20,
-      "note": "Verso Edge — ponte di osservazione ed esperienza immersiva",
-      "detail": "Linea 7: sali a Grand Central-42 St, direzione 34 St-Hudson Yards, 3 fermate, scendi a 34 St-Hudson Yards."
+      "distanceKm": 1.0,
+      "minutes": 13,
+      "note": "Verso la Cattedrale di San Patrizio"
     },
     {
       "mode": "a piedi",
       "line": null,
-      "distanceKm": 0.1,
-      "minutes": 2,
-      "note": "Verso Vessel e piazza di Hudson Yards"
+      "distanceKm": 0.6,
+      "minutes": 8,
+      "note": "Verso Fifth Avenue e Louis Vuitton"
     },
     {
-      "mode": "metro",
-      "line": "7 D F",
-      "distanceKm": 2.7,
-      "minutes": 20,
-      "note": "Verso Rockefeller Center e Fifth Avenue",
-      "detail": "Linea 7: sali a 34 St-Hudson Yards, direzione Flushing, 2 fermate, scendi a 5 Av-Bryant Park. Cambia: Linea D o F: sali a 42 St-Bryant Park, direzione Uptown, 1 fermata, scendi a 47-50 Sts-Rockefeller Ctr."
+      "mode": "a piedi",
+      "line": null,
+      "distanceKm": 0.6,
+      "minutes": 8,
+      "note": "Verso Radio City"
     },
     {
       "mode": "a piedi",
       "line": null,
       "distanceKm": 0.3,
       "minutes": 4,
-      "note": "Verso Radio City Music Hall (esterno)"
+      "note": "Verso il Rockefeller Center"
     },
     {
       "mode": "a piedi",
       "line": null,
-      "distanceKm": 0.4,
-      "minutes": 6,
-      "note": "Verso Cattedrale di San Patrizio"
+      "distanceKm": 0.0,
+      "minutes": 1,
+      "note": "Verso il pranzo"
+    },
+    {
+      "mode": "metro",
+      "line": "D F 7",
+      "distanceKm": 2.7,
+      "minutes": 20,
+      "note": "Verso l'Edge",
+      "detail": "Linea D o F: sali a 47-50 Sts-Rockefeller Ctr, direzione Downtown, 1 fermata, scendi a 42 St-Bryant Park. Cambia: Linea 7: sali a 5 Av-Bryant Park, direzione 34 St-Hudson Yards, 2 fermate, scendi a 34 St-Hudson Yards."
+    },
+    {
+      "mode": "a piedi",
+      "line": null,
+      "distanceKm": 0.1,
+      "minutes": 2,
+      "note": "Verso il Vessel"
+    },
+    {
+      "mode": "a piedi",
+      "line": null,
+      "distanceKm": 1.0,
+      "minutes": 14,
+      "note": "Verso l'hotel"
+    },
+    {
+      "mode": "metro",
+      "line": "D F",
+      "distanceKm": 1.8,
+      "minutes": 15,
+      "note": "Verso Top of the Rock",
+      "detail": "Linea D o F: sali a 34 St-Herald Square, direzione Uptown, 2 fermate, scendi a 47-50 Sts-Rockefeller Ctr. A piedi circa 25 min."
     },
     {
       "mode": "a piedi",
       "line": null,
       "distanceKm": 0.6,
       "minutes": 8,
-      "note": "Verso Fifth Avenue, le grandi firme e Louis Vuitton"
-    },
-    {
-      "mode": "a piedi",
-      "line": null,
-      "distanceKm": 0.7,
-      "minutes": 9,
-      "note": "Verso Top of the Rock"
-    },
-    {
-      "mode": "a piedi",
-      "line": null,
-      "distanceKm": 0.6,
-      "minutes": 8,
-      "note": "Verso Times Square by night"
+      "note": "Verso Times Square"
     },
     {
       "mode": "a piedi",
       "line": null,
       "distanceKm": 1.1,
       "minutes": 15,
-      "note": "Verso Cena a Hell's Kitchen"
+      "note": "Verso Hell's Kitchen"
     },
     {
       "mode": "a piedi",

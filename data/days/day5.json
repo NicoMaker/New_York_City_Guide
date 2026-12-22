@@ -8,20 +8,20 @@
     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Grand_Central_Station_Main_Concourse_Jan_2006.jpg?width=1200",
     "alt": "Sala principale di Grand Central Terminal"
   },
-  "summary": "Giorno di partenza tranquillo: Grand Central, Chrysler Building, un po' di tempo libero vicino all'hotel e poi JFK entro le 17:00 (volo alle 20:00).",
+  "summary": "Uscita alle 8:30: Grand Central e Chrysler Building, check-out entro le 11:00, tempo libero e partenza per JFK (volo alle 20:00).",
   "stops": [
     {
-      "time": "09:00",
-      "title": "Colazione con calma & check-out",
+      "time": "08:30",
+      "title": "Uscita dall'hotel",
       "tag": "LOGISTICA",
-      "text": "Check-out entro le 11:00: lasciate i bagagli in deposito all'hotel.",
+      "text": "Si esce alle 8:30 con colazione lungo la strada. Prima di uscire, prepara le valigie.",
       "address": "EVEN Hotel Times Square South, 321 W 35th St, New York, NY 10001",
       "lat": 40.7535,
       "lon": -73.9939,
       "mapQuery": "EVEN Hotel New York Times Square South, 321 W 35th St"
     },
     {
-      "time": "10:00",
+      "time": "09:10",
       "title": "Grand Central Terminal",
       "tag": "ARCHITETTURA",
       "text": "La grande sala con il soffitto a volta blu dipinto di costellazioni è gratuita e a due passi da Midtown. Da fuori, bella vista sul Chrysler Building.",
@@ -35,7 +35,7 @@
       "mapQuery": "Grand Central Terminal"
     },
     {
-      "time": "10:45",
+      "time": "09:50",
       "title": "Chrysler Building e Tudor City",
       "tag": "TAPPA LEGGERA",
       "text": "Due passi da Grand Central: l'atrio Art Déco del Chrysler Building e il ponte di Tudor City sulla 42nd Street.",
@@ -45,7 +45,17 @@
       "mapQuery": "Chrysler Building"
     },
     {
-      "time": "11:45",
+      "time": "10:45",
+      "title": "Check-out e deposito bagagli",
+      "tag": "LOGISTICA",
+      "text": "Check-out entro le 11:00: lasciate i bagagli in deposito all'hotel.",
+      "address": "EVEN Hotel Times Square South, 321 W 35th St, New York, NY 10001",
+      "lat": 40.7535,
+      "lon": -73.9939,
+      "mapQuery": "EVEN Hotel New York Times Square South, 321 W 35th St"
+    },
+    {
+      "time": "11:15",
       "title": "Tempo libero vicino all'hotel",
       "tag": "TEMPO LIBERO",
       "text": "Ultimi acquisti, un bagel o un pretzel, senza allontanarsi dai bagagli.",
@@ -117,8 +127,15 @@
       "line": "7 1 2 3",
       "distanceKm": 2.0,
       "minutes": 27,
-      "note": "Rientro verso l'hotel",
+      "note": "Rientro in hotel per il check-out",
       "detail": "Linea 7: sali a Grand Central-42 St, direzione 34 St-Hudson Yards, 2 fermate, scendi a Times Sq-42 St. Cambia: Linea 1, 2 o 3: sali a Times Sq-42 St, direzione Downtown, 1 fermata, scendi a 34 St-Penn Station."
+    },
+    {
+      "mode": "a piedi",
+      "line": null,
+      "distanceKm": 0,
+      "minutes": 0,
+      "note": "In hotel"
     },
     {
       "mode": "a piedi",

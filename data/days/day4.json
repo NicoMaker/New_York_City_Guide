@@ -8,8 +8,18 @@
     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/NYC_Empire_State_Building.jpg?width=1200",
     "alt": "Empire State Building al tramonto"
   },
-  "summary": "Mattina libera tra Village e SoHo, Intrepid con Concorde alle 13:30, sosta al Pier 78 ed Empire State alle 16:30. Serata tranquilla tra Macy's e Koreatown.",
+  "summary": "Uscita alle 8:30. Mattina libera tra Village e SoHo, Intrepid con Concorde alle 13:30, sosta al Pier 78 ed Empire State alle 16:30. Serata tranquilla tra Macy's e Koreatown.",
   "stops": [
+    {
+      "time": "08:30",
+      "title": "Uscita dall'hotel",
+      "tag": "LOGISTICA",
+      "text": "Si esce alle 8:30: metro verso il Village.",
+      "address": "EVEN Hotel Times Square South, 321 W 35th St, New York, NY 10001",
+      "lat": 40.7535,
+      "lon": -73.9939,
+      "mapQuery": "EVEN Hotel New York Times Square South, 321 W 35th St"
+    },
     {
       "time": "09:00",
       "title": "Greenwich Village & Washington Square Park",
@@ -119,6 +129,14 @@
   ],
   "links": [
     {
+      "mode": "metro",
+      "line": "A C E",
+      "distanceKm": 2.7,
+      "minutes": 20,
+      "note": "Verso Greenwich Village & Washington Square Park",
+      "detail": "Linea A: sali a 34 St-Penn Station, direzione Downtown, 2 fermate, scendi a W 4 St-Washington Sq. Con la C o la E le fermate sono 3."
+    },
+    {
       "mode": "a piedi",
       "line": null,
       "distanceKm": 1.3,
@@ -175,9 +193,5 @@
       "minutes": 15,
       "note": "Verso l'hotel"
     }
-  ],
-  "start": {
-    "line": "A C E",
-    "detail": "Dall'hotel: Linea A: sali a 34 St-Penn Station, direzione Downtown, 2 fermate, scendi a W 4 St-Washington Sq. Con la C o la E le fermate sono 3."
-  }
+  ]
 }
