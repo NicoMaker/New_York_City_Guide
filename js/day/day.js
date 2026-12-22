@@ -35,7 +35,7 @@ export function renderDaySection(day, lineColorMap) {
       <div class="day-date">${esc(day.date)}</div>
     </div>
     <div class="day-banner-wrap">
-      <img src="${esc(day.banner.src)}" alt="${esc(day.banner.alt)}" loading="lazy">
+      <img onerror="this.style.display='none'" src="${esc(day.banner.src)}" alt="${esc(day.banner.alt)}" loading="lazy">
     </div>
     <p class="day-summary">${esc(day.summary)}</p>
     ${renderDayGallery(day)}

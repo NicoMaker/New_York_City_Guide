@@ -31,7 +31,7 @@ export function renderStop(stop, index, lineColorMap) {
     : "";
 
   const imgHTML = stop.image
-    ? `<img class="stop-img" src="${esc(stop.image.src)}" alt="${esc(stop.image.alt)}" loading="lazy">`
+    ? `<img onerror="this.style.display='none'" class="stop-img" src="${esc(stop.image.src)}" alt="${esc(stop.image.alt)}" loading="lazy">`
     : "";
 
   const noteClass = stop.tag === "ATTENZIONE ORARI" ? " note" : "";

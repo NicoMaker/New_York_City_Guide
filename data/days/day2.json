@@ -2,187 +2,203 @@
   "id": "day2",
   "num": "02",
   "color": "#C9962C",
-  "title": "Midtown: Empire State & Top of the Rock 🇺🇸",
+  "title": "Statua, 11 Settembre, elicottero & Broadway 🇺🇸",
   "date": "Sabato 2 Gennaio 2027",
   "banner": {
-    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/NYC_Empire_State_Building.jpg?width=1200",
-    "alt": "Empire State Building al tramonto"
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Statue_of_Liberty%2C_NY.jpg?width=1200",
+    "alt": "Statua della Libertà, New York"
   },
-  "summary": "Giornata verticale: due dei belvedere più famosi del mondo, la Quinta Strada e Rockefeller Center. Consiglio: Empire State al mattino presto (meno coda) e Top of the Rock al tramonto — perché da lì vedi l'Empire State illuminato, cosa che dall'Empire State stesso non puoi fare. In serata, dal molo di Hell's Kitchen si parte per una crociera panoramica sull'Hudson: skyline illuminato, passaggio ravvicinato alla Statua della Libertà e transito sotto il Ponte di Brooklyn, prima di tornare a riva per Times Square by night.",
+  "summary": "Uscita alle 8:30, traghetto, Memoriale alle 13:30, Wall Street, volo alle 16:00, Ponte di Brooklyn, cena a DUMBO e Broadway. Giornata molto piena: se il traghetto tarda, salta Ellis Island.",
   "stops": [
     {
-      "time": "07:45",
-      "title": "Madison Square Park & Flatiron Building",
-      "tag": "PASSEGGIATA MATTUTINA",
-      "text": "Prima che arrivi la folla, attraversa questo parco storico all'incrocio tra Fifth Avenue, Broadway e Madison Avenue. Da qui hai la vista da cartolina sul Flatiron Building, il grattacielo a forma di ferro da stiro del 1902 che ha dato il nome a tutto il quartiere. Se hai tempo, il parco ospita anche il primo Shake Shack al mondo, nato qui come chiosco nel 2004.",
-      "address": "Madison Square Park, 23rd St & 5th Ave, Manhattan",
-      "lat": 40.742,
-      "lon": -73.9878,
-      "mapQuery": "Madison+Square+Park+New+York"
-    },
-    {
       "time": "08:30",
-      "title": "Empire State Building",
-      "tag": "DA PRENOTARE",
-      "text": "Prenota il time-slot online per saltare la fila principale. Sali all'86° piano (terrazza esterna); se vuoi anche il 102° metti in conto un supplemento e altri 15-20 minuti.",
-      "address": "20 W 34th St, Manhattan",
-      "lat": 40.7484,
-      "lon": -73.9857,
+      "title": "Uscita dall'albergo",
+      "tag": "LOGISTICA",
+      "text": "Si esce presto: metro verso South Ferry / Bowling Green per i controlli di sicurezza prima del traghetto. Porta documenti, guanti e i biglietti.",
+      "address": "Hotel"
+    },
+    {
+      "time": "09:00",
+      "title": "Battery Park — imbarco per Liberty Island",
+      "tag": "DA COMPRARE",
+      "text": "ATTENZIONE: il traghetto NON è tra le 5 attrazioni CityPASS prenotate, il biglietto va comprato a parte sul sito Statue City Cruises. Arriva presto per i controlli; partenza prevista alle 10:00 (verifica l'orario invernale).",
+      "address": "Battery Park, State St, Manhattan",
+      "lat": 40.7033,
+      "lon": -74.017,
+      "mapQuery": "Battery+Park+Statue+Cruises+New+York"
+    },
+    {
+      "time": "10:20",
+      "title": "Statua della Libertà",
+      "tag": "ICONA",
+      "text": "Giro breve intorno al basamento: hai il Museo dell'11 settembre alle 13:30.",
+      "address": "Liberty Island",
+      "lat": 40.6892,
+      "lon": -74.0445,
       "image": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Empire_State_Building_%28aerial_view%29.jpg?width=900",
-        "alt": "Empire State Building visto dall'alto"
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Statue_of_Liberty_7.jpg?width=900",
+        "alt": "Statua della Libertà vista dal basso"
       },
-      "mapQuery": "Empire+State+Building"
+      "mapQuery": "Statue+of+Liberty+National+Monument"
     },
     {
-      "time": "10:30",
-      "title": "Quinta Strada verso nord",
-      "tag": "PASSEGGIATA",
-      "text": "Vetrine, la New York Public Library con i leoni di pietra, Bryant Park (a inizio gennaio spesso c'è ancora la pista di pattinaggio).",
-      "address": "5th Ave, Manhattan",
-      "lat": 40.7532,
-      "lon": -73.9822,
-      "mapQuery": "New+York+Public+Library+5th+Avenue"
+      "time": "11:20",
+      "title": "Ellis Island — Museo dell'Immigrazione",
+      "tag": "STORIA",
+      "text": "Visita breve (massimo 45 minuti) e traghetto entro le 12:15. Se c'è coda o ritardo, resta a bordo e salta Ellis Island.",
+      "address": "Ellis Island",
+      "lat": 40.6993,
+      "lon": -74.0413,
+      "mapQuery": "Ellis+Island"
     },
     {
-      "time": "12:30",
-      "title": "Pranzo — Grand Central Market o food hall",
+      "time": "12:45",
+      "title": "Pranzo veloce a Bowling Green",
       "tag": "CIBO",
-      "text": "Ottimo per assaggiare più cose in un posto solo senza perdere tempo.",
-      "lat": 40.7527,
-      "lon": -73.9772
+      "text": "Qualcosa da asporto, poi a piedi al Memoriale.",
+      "address": "Bowling Green",
+      "lat": 40.7049,
+      "lon": -74.0137
     },
     {
-      "time": "14:00",
-      "title": "MoMA (opzionale)",
-      "tag": "FACOLTATIVO",
-      "text": "Se ami l'arte moderna, due ore qui volano. Se preferisci più tempo libero per lo shopping, salta questa tappa senza rimpianti — il programma regge comunque.",
-      "address": "11 W 53rd St, Manhattan",
-      "lat": 40.7614,
-      "lon": -73.9776,
-      "mapQuery": "MoMA+New+York"
+      "time": "13:30",
+      "title": "9/11 Memorial & Museum",
+      "tag": "PRENOTATO CITYPASS",
+      "text": "Biglietto prenotato: sabato 2 gennaio, 13:30. Conta circa un'ora e mezza.",
+      "address": "180 Greenwich St, Manhattan",
+      "lat": 40.7115,
+      "lon": -74.0134,
+      "mapQuery": "9/11+Memorial+Museum+New+York"
     },
     {
-      "time": "16:15",
-      "title": "Rockefeller Center & pista di pattinaggio",
-      "tag": "ICONA STAGIONALE",
-      "text": "L'albero di Natale resta acceso di solito fino ai primi giorni di gennaio: potresti farcela per un pelo. Anche senza albero, la piazza col Prometheus dorato e la pista è molto scenografica.",
-      "address": "45 Rockefeller Plaza, Manhattan",
-      "lat": 40.7587,
-      "lon": -73.9787,
-      "mapQuery": "Rockefeller+Center"
+      "time": "15:00",
+      "title": "Wall Street e il deposito dell'oro (esterno)",
+      "tag": "FINANZA",
+      "text": "Charging Bull, Federal Hall, Borsa e la Federal Reserve di 33 Liberty St. I tour pubblici del caveau dell'oro risultano sospesi, e comunque non si facevano nei weekend: si vede solo da fuori.",
+      "address": "33 Liberty St",
+      "lat": 40.7087,
+      "lon": -74.0087,
+      "mapQuery": "Federal Reserve Bank of New York"
     },
     {
-      "time": "16:45",
-      "title": "Top of the Rock al tramonto",
-      "tag": "DA PRENOTARE",
-      "text": "Prenota lo slot proprio intorno al tramonto (~16:40 a inizio gennaio) per vedere la città passare dalla luce del giorno alle luci notturne, con l'Empire State come protagonista dello skyline.",
-      "address": "30 Rockefeller Plaza, Manhattan",
-      "lat": 40.7588,
-      "lon": -73.9797,
+      "time": "15:30",
+      "title": "Volo in elicottero (decollo 16:00)",
+      "tag": "DA CONFERMARE",
+      "text": "Controlla sulla prenotazione eliporto, orario di presentazione (di solito 30 minuti prima) e documenti richiesti. Qui è indicato il Downtown Manhattan Heliport, Pier 6: conferma che sia quello giusto. Se non hai ancora prenotato, fallo subito.",
+      "address": "Downtown Manhattan Heliport, Pier 6",
+      "lat": 40.7012,
+      "lon": -74.009,
+      "mapQuery": "Downtown Manhattan Heliport"
+    },
+    {
+      "time": "16:50",
+      "title": "Ponte di Brooklyn a piedi, con le luci",
+      "tag": "VISTA",
+      "text": "Spostato dopo il volo: sarà il crepuscolo, con la città illuminata. 25-35 minuti di camminata, tira vento.",
+      "address": "Brooklyn Bridge, accesso lato Manhattan: Park Row / City Hall",
+      "lat": 40.7128,
+      "lon": -74.006,
       "image": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Manhattan_from_top_of_the_rock.JPG?width=900",
-        "alt": "Vista su Manhattan dal Top of the Rock"
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Brooklyn_Bridge_Manhattan.jpg?width=900",
+        "alt": "Ponte di Brooklyn con lo skyline di Manhattan"
       },
-      "mapQuery": "Top+of+the+Rock"
+      "mapQuery": "Brooklyn+Bridge+pedestrian+entrance"
     },
     {
       "time": "18:00",
-      "title": "Crociera sull'Hudson — Circle Line Landmarks Cruise",
-      "tag": "CROCIERA SERALE",
-      "text": "Da Pier 83, a due passi da Hell's Kitchen, la Landmarks Cruise (circa 90 minuti) scende lungo l'Hudson costeggiando Hudson Yards e One World Trade Center fino ad avvicinarsi a pochi metri dalla Statua della Libertà, illuminata contro lo skyline. Il ritorno passa sotto i ponti di Brooklyn, Manhattan e Williamsburg lungo l'East River, prima di riattraccare al molo. Di sera il giro è più tranquillo e spettacolare grazie alle luci della città; prenota online in anticipo e vestiti a strati, sull'acqua a gennaio il vento è pungente. Bar a bordo per scaldarsi con qualcosa di caldo.",
-      "address": "Pier 83, W 42nd St, Manhattan",
-      "lat": 40.7648,
-      "lon": -74.0021,
-      "mapQuery": "Circle+Line+Sightseeing+Cruises+Pier+83"
-    },
-    {
-      "time": "19:30",
-      "title": "Times Square by night",
-      "tag": "DA VEDERE",
-      "text": "Dal molo a Times Square sono 15-20 minuti a piedi lungo la 42nd Street. Ora che il grosso della folla di Capodanno si è diradato, è il momento giusto per vederla senza il caos del 31: insegne luminose, folla di sera ma gestibile, l'atmosfera più iconica di Manhattan.",
-      "address": "Times Square, Manhattan",
-      "lat": 40.758,
-      "lon": -73.9855,
+      "title": "DUMBO, Brooklyn — cena con vista skyline",
+      "tag": "CIBO & VISTA",
+      "text": "Cena con vista. Riparti entro le 19:10 per Broadway.",
+      "address": "Washington St / Water St, DUMBO, Brooklyn",
+      "lat": 40.7033,
+      "lon": -73.9903,
       "image": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Times_Square%2C_New_York_City_%28HDR%29.jpg?width=900",
-        "alt": "Times Square di notte con le insegne luminose"
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Washington_Street%2C_Dumbo%2C_Brooklyn.jpg?width=900",
+        "alt": "Washington Street a DUMBO con il Manhattan Bridge sullo sfondo"
       },
-      "mapQuery": "Times+Square+New+York"
+      "mapQuery": "DUMBO+Brooklyn+Washington+Street"
     },
     {
-      "time": "20:15",
-      "title": "Cena a Hell's Kitchen",
-      "tag": "CIBO",
-      "text": "Zona con altissima densità di ristoranti di ogni tipo e prezzo, a due passi da Times Square.",
-      "address": "Hell's Kitchen, Manhattan",
-      "lat": 40.7638,
-      "lon": -73.9918
+      "time": "20:00",
+      "title": "Spettacolo a Broadway",
+      "tag": "DA COMPRARE",
+      "text": "Scegli lo spettacolo e compra il biglietto. Controlla l'orario esatto: se inizia alle 19:00, cena dopo lo spettacolo.",
+      "address": "Theater District, Times Square",
+      "lat": 40.759,
+      "lon": -73.9845,
+      "mapQuery": "Broadway Theater District"
     }
   ],
   "links": [
     {
-      "mode": "a piedi",
-      "line": null,
-      "distanceKm": 1.1,
-      "minutes": 14,
-      "note": "Da Madison Square Park verso l'Empire State Building"
-    },
-    {
-      "mode": "a piedi",
-      "line": null,
-      "distanceKm": 1.5,
-      "minutes": 20,
-      "note": "Da Empire State verso la Quinta Strada"
-    },
-    {
-      "mode": "a piedi",
-      "line": null,
-      "distanceKm": 0.3,
-      "minutes": 4,
-      "note": "Verso Grand Central"
-    },
-    {
       "mode": "metro",
-      "line": "B/D/F/M fino a 47-50 Sts",
-      "distanceKm": 1.9,
-      "minutes": 15,
-      "note": "Verso il MoMA"
+      "line": "1 o 4/5 verso South Ferry / Bowling Green",
+      "distanceKm": 7,
+      "minutes": 30,
+      "note": "Verso Battery Park — imbarco per Liberty Island"
     },
     {
-      "mode": "a piedi",
-      "line": null,
-      "distanceKm": 0.4,
-      "minutes": 6,
-      "note": "Verso Rockefeller Center"
-    },
-    {
-      "mode": "a piedi",
-      "line": null,
-      "distanceKm": 0.1,
-      "minutes": 2,
-      "note": "Ingresso Top of the Rock"
-    },
-    {
-      "mode": "taxi",
-      "line": "M42 bus o taxi",
-      "distanceKm": 1.9,
-      "minutes": 18,
-      "note": "Verso l'imbarco della crociera, Pier 83 (W 42nd St)"
-    },
-    {
-      "mode": "a piedi",
-      "line": null,
-      "distanceKm": 1.6,
+      "mode": "traghetto",
+      "line": "Statue City Cruises",
+      "distanceKm": 2.6,
       "minutes": 20,
-      "note": "Dal molo verso Times Square"
+      "note": "Verso Statua della Libertà"
+    },
+    {
+      "mode": "traghetto",
+      "line": "Statue City Cruises",
+      "distanceKm": 0.8,
+      "minutes": 10,
+      "note": "Verso Ellis Island — Museo dell'Immigrazione"
+    },
+    {
+      "mode": "traghetto",
+      "line": "Statue City Cruises",
+      "distanceKm": 2.6,
+      "minutes": 25,
+      "note": "Verso Pranzo veloce a Bowling Green"
+    },
+    {
+      "mode": "a piedi",
+      "line": null,
+      "distanceKm": 1.0,
+      "minutes": 13,
+      "note": "Verso 9/11 Memorial & Museum"
     },
     {
       "mode": "a piedi",
       "line": null,
       "distanceKm": 0.7,
-      "minutes": 10,
-      "note": "Verso Hell's Kitchen"
+      "minutes": 9,
+      "note": "Verso Wall Street e il deposito dell'oro (esterno)"
+    },
+    {
+      "mode": "a piedi",
+      "line": null,
+      "distanceKm": 1.1,
+      "minutes": 15,
+      "note": "Verso Volo in elicottero (decollo 16:00)"
+    },
+    {
+      "mode": "a piedi",
+      "line": null,
+      "distanceKm": 1.7,
+      "minutes": 23,
+      "note": "Verso Ponte di Brooklyn a piedi, con le luci"
+    },
+    {
+      "mode": "a piedi",
+      "line": null,
+      "distanceKm": 2.2,
+      "minutes": 29,
+      "note": "Verso DUMBO, Brooklyn — cena con vista skyline"
+    },
+    {
+      "mode": "metro",
+      "line": "A/C fino a 42 St",
+      "distanceKm": 7.5,
+      "minutes": 40,
+      "note": "Verso Spettacolo a Broadway"
     }
   ]
 }

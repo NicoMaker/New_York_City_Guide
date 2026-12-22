@@ -2,171 +2,195 @@
   "id": "day1",
   "num": "01",
   "color": "#1E5AA8",
-  "title": "Lower Manhattan & Statua della Libertà 🇺🇸",
+  "title": "Midtown: Edge, San Patrizio & Top of the Rock 🇺🇸",
   "date": "Venerdì 1 Gennaio 2027 — Capodanno",
   "banner": {
-    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Statue_of_Liberty%2C_NY.jpg?width=1200",
-    "alt": "Statua della Libertà, New York"
+    "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Hudson%20Yards%20from%20Hudson%20Commons%20%2895131p%29.jpg?width=900",
+    "alt": "Hudson Yards"
   },
-  "summary": "Si parte presto per battere le code al traghetto. Giornata dedicata ai simboli della città vecchia: Statua della Libertà, Ellis Island, Ground Zero, Wall Street e il ponte di Brooklyn al tramonto.",
+  "summary": "Partenza lenta, poi Bryant Park, Grand Central, Edge alle 13:15, Rockefeller Center, Cattedrale di San Patrizio e Top of the Rock alle 17:30. Il MoMA è tolto.",
   "stops": [
     {
-      "time": "08:30",
-      "title": "Battery Park — imbarco per Liberty Island",
-      "tag": "DA PRENOTARE",
-      "text": "I traghetti Statue Cruises partono da Battery Park. Prenota online in anticipo (il biglietto Reserve include Statua + Ellis Island); anche a Capodanno il servizio è attivo con orari ridotti.",
-      "address": "Battery Park, State St, Manhattan",
-      "lat": 40.7033,
-      "lon": -74.017,
-      "mapQuery": "Battery+Park+Statue+Cruises+New+York"
+      "time": "10:00",
+      "title": "Colazione senza fretta",
+      "tag": "CIBO",
+      "text": "Partenza lenta dopo il Capodanno. Poi dall'hotel si va a Bryant Park a piedi (circa 20 minuti).",
+      "address": "Vicino all'hotel",
+      "lat": 40.7549,
+      "lon": -73.984
     },
     {
-      "time": "09:30",
-      "title": "Statua della Libertà",
-      "tag": "ICONA",
-      "text": "Passeggia intorno al basamento; se hai prenotato il biglietto per la corona, tieni conto di sicurezza aggiuntiva e limite di oggetti a bordo.",
-      "address": "Liberty Island",
-      "lat": 40.6892,
-      "lon": -74.0445,
-      "image": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Statue_of_Liberty_7.jpg?width=900",
-        "alt": "Statua della Libertà vista dal basso"
-      },
-      "mapQuery": "Statue+of+Liberty+National+Monument"
+      "time": "10:45",
+      "title": "Bryant Park (NYPL solo esterno)",
+      "tag": "PASSEGGIATA",
+      "text": "La New York Public Library è molto probabilmente chiusa il 1° gennaio: si vede la facciata con i leoni, poi il parco.",
+      "address": "Bryant Park, 42nd St & 6th Ave",
+      "lat": 40.7536,
+      "lon": -73.9832,
+      "mapQuery": "Bryant Park New York"
     },
     {
       "time": "11:15",
-      "title": "Ellis Island — Museo dell'Immigrazione",
-      "tag": "STORIA",
-      "text": "Il museo racconta la storia dei milioni di migranti entrati negli Stati Uniti da qui tra il 1892 e il 1954. Molto toccante, merita almeno un'ora.",
-      "address": "Ellis Island",
-      "lat": 40.6993,
-      "lon": -74.0413,
-      "mapQuery": "Ellis+Island"
-    },
-    {
-      "time": "13:30",
-      "title": "Pranzo veloce a Financial District",
-      "tag": "CIBO",
-      "text": "Tornati sulla terraferma, punta su un food hall o un deli intorno a Wall Street.",
-      "lat": 40.7075,
-      "lon": -74.009
-    },
-    {
-      "time": "14:45",
-      "title": "9/11 Memorial & Museum",
-      "tag": "MEMORIALE",
-      "text": "Le due vasche memoriali sull'impronta delle Torri Gemelle sono ad accesso libero. Il museo sotterraneo è a pagamento e richiede almeno 1h30.",
-      "address": "180 Greenwich St, Manhattan",
-      "lat": 40.7115,
-      "lon": -74.0134,
-      "mapQuery": "9/11+Memorial+Museum+New+York"
-    },
-    {
-      "time": "16:15",
-      "title": "Oculus",
+      "title": "Grand Central Terminal",
       "tag": "ARCHITETTURA",
-      "text": "Lo spettacolare hub dei trasporti disegnato da Santiago Calatrava, con la sua struttura a costole bianche che ricorda un uccello in volo: un centro commerciale/stazione da vedere anche solo di passaggio.",
-      "address": "Westfield World Trade Center, Manhattan",
-      "lat": 40.7115,
-      "lon": -74.0099,
-      "mapQuery": "Oculus+World+Trade+Center"
-    },
-    {
-      "time": "16:45",
-      "title": "Wall Street — Charging Bull & Federal Hall",
-      "tag": "SIMBOLO FINANZIARIO",
-      "text": "Il cuore della finanza mondiale: passa dal Charging Bull (il toro di bronzo, meta fotografica classica), ammira la facciata neoclassica della Federal Hall e la sede storica del New York Stock Exchange. La strada è stretta e sempre affollata di turisti in cerca dello scatto col toro.",
-      "address": "Wall St, Financial District, Manhattan",
-      "lat": 40.7069,
-      "lon": -74.0107,
-      "mapQuery": "Wall+Street+Charging+Bull+New+York"
-    },
-    {
-      "time": "17:15",
-      "title": "Ponte di Brooklyn a piedi, al tramonto",
-      "tag": "VISTA",
-      "text": "La camminata dura circa 25-30 minuti. A inizio gennaio il sole tramonta verso le 16:40, quindi arriverai con la luce blu della sera — porta i guanti, sul ponte tira vento.",
-      "address": "Brooklyn Bridge, accesso lato Manhattan: Park Row / City Hall",
-      "lat": 40.7128,
-      "lon": -74.006,
+      "text": "La grande sala con il soffitto dipinto di costellazioni, gratuita. 7 minuti a piedi da Bryant Park.",
+      "address": "89 E 42nd St, Manhattan",
+      "lat": 40.7527,
+      "lon": -73.9772,
       "image": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Brooklyn_Bridge_Manhattan.jpg?width=900",
-        "alt": "Ponte di Brooklyn con lo skyline di Manhattan"
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Grand_Central_Station_Main_Concourse_Jan_2006.jpg?width=900",
+        "alt": "Sala principale di Grand Central Terminal"
       },
-      "mapQuery": "Brooklyn+Bridge+pedestrian+entrance"
+      "mapQuery": "Grand+Central+Terminal"
     },
     {
-      "time": "18:00",
-      "title": "DUMBO, Brooklyn — cena con vista skyline",
-      "tag": "CIBO & VISTA",
-      "text": "Da Washington St / Water St hai la vista da cartolina sul Manhattan Bridge. Zona piena di ristoranti e la storica Grimaldi's Pizza.",
-      "address": "Washington St / Water St, DUMBO, Brooklyn",
-      "lat": 40.7033,
-      "lon": -73.9903,
+      "time": "12:00",
+      "title": "Pranzo a Grand Central",
+      "tag": "CIBO",
+      "text": "Pranzo veloce nel food hall. Parti entro le 12:40: l'Edge ha orario fisso. La linea 7 da Grand Central arriva a 34 St-Hudson Yards.",
+      "address": "Grand Central Terminal",
+      "lat": 40.7527,
+      "lon": -73.9772
+    },
+    {
+      "time": "13:15",
+      "title": "Edge — ponte di osservazione ed esperienza immersiva",
+      "tag": "PRENOTATO CITYPASS",
+      "text": "Biglietto prenotato: venerdì 1 gennaio, 13:15. Terrazza sospesa al 100° piano sopra Hudson Yards.",
+      "address": "30 Hudson Yards",
+      "lat": 40.7539,
+      "lon": -74.0009,
+      "mapQuery": "Edge Hudson Yards",
       "image": {
-        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Washington_Street%2C_Dumbo%2C_Brooklyn.jpg?width=900",
-        "alt": "Washington Street a DUMBO con il Manhattan Bridge sullo sfondo"
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Hudson%20Yards%20from%20Hudson%20Commons%20%2895131p%29.jpg?width=900",
+        "alt": "Hudson Yards con il grattacielo dell'Edge"
+      }
+    },
+    {
+      "time": "15:45",
+      "title": "Rockefeller Center e Fifth Avenue",
+      "tag": "ICONA",
+      "text": "Piazza, pista di pattinaggio e albero (se ancora acceso), poi le vetrine della Quinta Strada.",
+      "address": "45 Rockefeller Plaza",
+      "lat": 40.7587,
+      "lon": -73.9787,
+      "mapQuery": "Rockefeller Center"
+    },
+    {
+      "time": "16:30",
+      "title": "Cattedrale di San Patrizio",
+      "tag": "CATTEDRALE",
+      "text": "Di fronte al Rockefeller Center, ingresso libero, apertura abituale 6:45–20:45. Il 1° gennaio è festa religiosa: durante le messe la visita può essere limitata. Spalle coperte, silenzio.",
+      "address": "Fifth Avenue, tra 50th e 51st St",
+      "lat": 40.7585,
+      "lon": -73.976,
+      "mapQuery": "St. Patrick's Cathedral New York",
+      "image": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/2016%20St.%20Patrick%27s%20Cathedral%20-%20Manhattan%2002.JPG?width=900",
+        "alt": "Facciata della Cattedrale di San Patrizio"
+      }
+    },
+    {
+      "time": "17:30",
+      "title": "Top of the Rock",
+      "tag": "PRENOTATO CITYPASS",
+      "text": "Biglietto prenotato: venerdì 1 gennaio, 17:30. Il sole tramonta verso le 16:40, quindi vedrai la città illuminata. Arriva con un quarto d'ora di anticipo.",
+      "address": "30 Rockefeller Plaza, Manhattan",
+      "lat": 40.7588,
+      "lon": -73.9797,
+      "image": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Manhattan_from_top_of_the_rock.JPG?width=900",
+        "alt": "Vista su Manhattan dal Top of the Rock"
       },
-      "mapQuery": "DUMBO+Brooklyn+Washington+Street"
+      "mapQuery": "Top+of+the+Rock"
+    },
+    {
+      "time": "19:00",
+      "title": "Times Square by night",
+      "tag": "DA VEDERE",
+      "text": "Dieci minuti a piedi dal Rockefeller Center: la piazza senza la ressa del 31.",
+      "address": "Times Square, Manhattan",
+      "lat": 40.758,
+      "lon": -73.9855,
+      "image": {
+        "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Times_Square%2C_New_York_City_%28HDR%29.jpg?width=900",
+        "alt": "Times Square di notte con le insegne luminose"
+      },
+      "mapQuery": "Times+Square+New+York"
+    },
+    {
+      "time": "19:45",
+      "title": "Cena a Hell's Kitchen",
+      "tag": "CIBO",
+      "text": "Zona con altissima densità di ristoranti di ogni tipo e prezzo, a due passi da Times Square.",
+      "address": "Hell's Kitchen, Manhattan",
+      "lat": 40.7638,
+      "lon": -73.9918
     }
   ],
   "links": [
     {
-      "mode": "traghetto",
-      "line": "Statue Cruises",
-      "distanceKm": 2.6,
+      "mode": "a piedi",
+      "line": null,
+      "distanceKm": 1.5,
       "minutes": 20,
-      "note": "Battery Park → Liberty Island"
-    },
-    {
-      "mode": "traghetto",
-      "line": "Statue Cruises",
-      "distanceKm": 0.8,
-      "minutes": 10,
-      "note": "Liberty Island → Ellis Island"
-    },
-    {
-      "mode": "traghetto + a piedi",
-      "line": "Statue Cruises → Battery Park",
-      "distanceKm": 3.4,
-      "minutes": 30,
-      "note": "Ritorno a Manhattan e verso Wall St"
-    },
-    {
-      "mode": "a piedi",
-      "line": null,
-      "distanceKm": 0.9,
-      "minutes": 12,
-      "note": "Verso il 9/11 Memorial"
-    },
-    {
-      "mode": "a piedi",
-      "line": null,
-      "distanceKm": 0.3,
-      "minutes": 4,
-      "note": "Attraversamento verso l'Oculus"
+      "note": "Verso Bryant Park (NYPL solo esterno)"
     },
     {
       "mode": "a piedi",
       "line": null,
       "distanceKm": 0.5,
       "minutes": 7,
-      "note": "Verso Wall Street"
+      "note": "Verso Grand Central Terminal"
     },
     {
       "mode": "a piedi",
       "line": null,
-      "distanceKm": 0.9,
-      "minutes": 12,
-      "note": "Da Wall Street all'accesso del ponte"
+      "distanceKm": 0,
+      "minutes": 2,
+      "note": "Verso Pranzo a Grand Central"
+    },
+    {
+      "mode": "metro",
+      "line": "7 fino a 34 St-Hudson Yards",
+      "distanceKm": 2.4,
+      "minutes": 20,
+      "note": "Verso Edge — ponte di osservazione ed esperienza immersiva"
+    },
+    {
+      "mode": "metro",
+      "line": "7 + B/D/F/M, oppure taxi",
+      "distanceKm": 2.6,
+      "minutes": 20,
+      "note": "Verso Rockefeller Center e Fifth Avenue"
     },
     {
       "mode": "a piedi",
       "line": null,
-      "distanceKm": 1.8,
-      "minutes": 28,
-      "note": "Attraversamento del Ponte di Brooklyn"
+      "distanceKm": 0.3,
+      "minutes": 4,
+      "note": "Verso Cattedrale di San Patrizio"
+    },
+    {
+      "mode": "a piedi",
+      "line": null,
+      "distanceKm": 0.4,
+      "minutes": 5,
+      "note": "Verso Top of the Rock"
+    },
+    {
+      "mode": "a piedi",
+      "line": null,
+      "distanceKm": 0.6,
+      "minutes": 8,
+      "note": "Verso Times Square by night"
+    },
+    {
+      "mode": "a piedi",
+      "line": null,
+      "distanceKm": 1.1,
+      "minutes": 15,
+      "note": "Verso Cena a Hell's Kitchen"
     }
   ]
 }

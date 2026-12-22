@@ -18,7 +18,7 @@ export function renderDayGallery(day) {
       (s) => `
     <button class="gallery-thumb" data-stop-index="${s.index}" data-day="${esc(day.id)}" type="button">
       <span class="gt-time">${esc(s.time)}</span>
-      <img src="${esc(s.image.src)}" alt="${esc(s.image.alt)}" loading="lazy">
+      <img onerror="this.style.display='none'" src="${esc(s.image.src)}" alt="${esc(s.image.alt)}" loading="lazy">
       <span class="gt-caption">${esc(noFlag(s.title))}</span>
     </button>`,
     )

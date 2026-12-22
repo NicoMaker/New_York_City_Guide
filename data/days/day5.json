@@ -8,7 +8,7 @@
     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Grand_Central_Station_Main_Concourse_Jan_2006.jpg?width=1200",
     "alt": "Sala principale di Grand Central Terminal"
   },
-  "summary": "Giorno di partenza: tempo contato. Con il volo alle 20:00 e l'obiettivo di essere in aeroporto entro le 17:00, hai una mattinata e un primo pomeriggio liberi — da tenere leggeri, vicino all'hotel e ai mezzi per JFK. Ci si ritaglia comunque quaranta minuti per un ultimo salto nel Queens, già esplorato più a fondo il giorno 3 (Harlem & Queens): stavolta da un altro angolo, quello di Long Island City.",
+  "summary": "Giorno di partenza: Grand Central, l'insegna Pepsi-Cola a Gantry Plaza e poi JFK entro le 17:00 (volo alle 20:00).",
   "stops": [
     {
       "time": "09:00",
@@ -32,17 +32,17 @@
     },
     {
       "time": "10:45",
-      "title": "Salto a Long Island City, Queens",
+      "title": "Pepsi-Cola Sign — Gantry Plaza, Long Island City",
       "tag": "QUARTIERE EXTRA",
       "text": "Dalla stazione 42nd St-Bryant Park, il treno 7 porta a Court Sq-23rd St, nel cuore di Long Island City, in circa 10-12 minuti: il modo più rapido per mettere piede nel Queens senza intaccare il programma. Cammina fino a Gantry Plaza State Park: da qui hai una delle viste più belle e meno turistiche sullo skyline di Midtown Manhattan, con le vecchie gru portuali e l'insegna Pepsi-Cola sullo sfondo.",
       "address": "Gantry Plaza State Park, Long Island City, Queens",
-      "lat": 40.7454,
-      "lon": -73.9599,
+      "lat": 40.7474,
+      "lon": -73.9586,
       "image": {
         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Pepsi_Sign_Gantry_Plaza_State_Park.JPG?width=900",
         "alt": "Insegna Pepsi-Cola a Gantry Plaza State Park, Queens, con lo skyline di Manhattan"
       },
-      "mapQuery": "Gantry+Plaza+State+Park+Queens"
+      "mapQuery": "Pepsi-Cola Sign, Long Island City"
     },
     {
       "time": "11:45",
@@ -75,7 +75,7 @@
       "time": "20:00",
       "title": "Decollo — si torna a casa",
       "tag": "FINE VIAGGIO",
-      "text": "Sei giorni, cinque quartieri, un Capodanno diverso dal solito. Buon rientro.",
+      "text": "Buon rientro.",
       "image": {
         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/2022_JetBlue_Terminal_5_JFK_Airport_1.jpg?width=900",
         "alt": "Terminal dell'aeroporto JFK pronto per il volo di rientro"
