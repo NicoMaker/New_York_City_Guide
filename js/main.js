@@ -12,10 +12,7 @@ import { renderDaySection } from "./day/day.js";
 import { renderTransitSection } from "./transit/transit.js";
 import { renderPractical } from "./practical/practical.js";
 import { bindGalleryClicks } from "./gallery/gallery.js";
-import {
-  bindStopToggles,
-  bindTopButton,
-} from "./interactions/interactions.js";
+import { bindStopToggles, bindTopButton } from "./interactions/interactions.js";
 
 async function init() {
   let data;
@@ -65,7 +62,10 @@ async function loadPhotos(root) {
     if (!src) return false;
     const probe = new Image();
     probe.src = src;
-    return probe.decode().then(() => true, () => false);
+    return probe.decode().then(
+      () => true,
+      () => false,
+    );
   };
   for (const img of root.querySelectorAll("img[data-title]")) {
     (async () => {

@@ -8,8 +8,7 @@ import { artFor } from "../core/foto.js";
 import { openStop } from "../interactions/interactions.js";
 
 export function renderDayGallery(day) {
-  const withImages = day.stops
-    .map((s, i) => ({ ...s, index: i }));
+  const withImages = day.stops.map((s, i) => ({ ...s, index: i }));
 
   if (!withImages.length) return "";
 

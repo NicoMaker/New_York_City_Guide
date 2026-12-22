@@ -61,7 +61,9 @@ export function renderConnector(link, lineColorMap) {
   if (!link) return "";
   const chips = lineChipsHTML(link.line, lineColorMap);
   const modeLabel = link.line && chips ? "" : link.line ? esc(link.line) : "";
-  const detail = link.detail ? `<span class="sc-note sc-detail">${esc(link.detail)}</span>` : "";
+  const detail = link.detail
+    ? `<span class="sc-note sc-detail">${esc(link.detail)}</span>`
+    : "";
   return `
     <div class="stop-connector">
       <span class="sc-icon">${modeIcon(link.mode)}</span>

@@ -30,16 +30,32 @@ export async function addDayMap(section, day) {
 
   // JFK è lontano: l'inquadratura parte sulle tappe in città
   const inCity = path.filter(([, lon]) => lon < -73.85);
-  map.fitBounds(inCity.length ? inCity : path, { padding: [30, 30], maxZoom: 15 });
-  L.polyline(path, { color: "#bf0a30", weight: 3, dashArray: "6 8" }).addTo(map);
+  map.fitBounds(inCity.length ? inCity : path, {
+    padding: [30, 30],
+    maxZoom: 15,
+  });
+  L.polyline(path, { color: "#bf0a30", weight: 3, dashArray: "6 8" }).addTo(
+    map,
+  );
 
   for (const list of places.values()) {
     const { stop } = list[0];
     const label = list.map((x) => x.n).join("·");
     L.marker([stop.lat, stop.lon], {
-      icon: L.divIcon({ className: "pin", html: `<span>${label}</span>`, iconSize: [30, 30] }),
+      icon: L.divIcon({
+        className: "pin",
+        html: `<span>${label}</span>`,
+        iconSize: [30, 30],
+      }),
     })
-      .bindPopup(list.map((x) => `<b>${x.n}. ${esc(noFlag(x.stop.title))}</b><br>${esc(x.stop.time)}`).join("<br>"))
+      .bindPopup(
+        list
+          .map(
+            (x) =>
+              `<b>${x.n}. ${esc(noFlag(x.stop.title))}</b><br>${esc(x.stop.time)}`,
+          )
+          .join("<br>"),
+      )
       .addTo(map);
   }
 
@@ -52,6 +68,11 @@ export async function addDayMap(section, day) {
   L.geoJSON(await base, {
     pane: "base",
     interactive: false,
-    style: { color: "#8fa3c4", weight: 1, fillColor: "#f4efe2", fillOpacity: 1 },
+    style: {
+      color: "#8fa3c4",
+      weight: 1,
+      fillColor: "#f4efe2",
+      fillOpacity: 1,
+    },
   }).addTo(map);
 }
