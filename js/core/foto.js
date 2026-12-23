@@ -49,6 +49,7 @@ const M = [
   ["Empire", "Empire State Building"],
   ["Macy", "Macy's Herald Square"],
   ["Koreatown", "Koreatown, Manhattan"],
+  ["Madison", "Madison Square Park"],
   ["Chrysler", "Chrysler Building"],
   [".", "Midtown Manhattan"],
 ];

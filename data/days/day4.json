@@ -2,13 +2,13 @@
   "id": "day4",
   "num": "04",
   "color": "#6B4E9E",
-  "title": "Village, SoHo, Intrepid & Empire State 🇺🇸",
+  "title": "Village, SoHo, Intrepid, Empire State & Madison Square 🇺🇸",
   "date": "Lunedì 4 Gennaio 2027",
   "banner": {
     "src": "https://commons.wikimedia.org/wiki/Special:FilePath/NYC_Empire_State_Building.jpg?width=1200",
     "alt": "Empire State Building al tramonto"
   },
-  "summary": "Uscita alle 8:30. Mattina libera tra Village e SoHo, Intrepid con Concorde alle 13:30, sosta al Pier 78 ed Empire State alle 16:30. Serata tranquilla tra Macy's e Koreatown.",
+  "summary": "Uscita alle 8:30. Mattina libera tra Village e SoHo, Intrepid con Concorde alle 13:30, sosta al Pier 78 ed Empire State alle 16:30. Poi Madison Square Park, Macy's e cena a Koreatown.",
   "stops": [
     {
       "time": "08:30",
@@ -98,16 +98,26 @@
     },
     {
       "time": "17:45",
+      "title": "Madison Square Park e Flatiron",
+      "tag": "PASSEGGIATA",
+      "text": "La piazza-parco di fronte al Flatiron Building, con vista sull'Empire State illuminato. Sosta breve per le foto, poi si risale verso Macy's.",
+      "address": "Madison Square Park, Madison Ave e E 23rd St",
+      "lat": 40.7423,
+      "lon": -73.988,
+      "mapQuery": "Madison Square Park New York"
+    },
+    {
+      "time": "18:30",
       "title": "Macy's Herald Square",
       "tag": "TAPPA LEGGERA",
-      "text": "Il grande magazzino storico, a pochi minuti dall'Empire State. Solo un giro, anche senza comprare.",
+      "text": "Il grande magazzino storico. Solo un giro, anche senza comprare.",
       "address": "151 W 34th St",
       "lat": 40.7508,
       "lon": -73.9895,
       "mapQuery": "Macy's Herald Square"
     },
     {
-      "time": "18:45",
+      "time": "19:15",
       "title": "Cena a Koreatown",
       "tag": "CIBO",
       "text": "Una via di ristoranti coreani tra Fifth Avenue e Broadway, comoda per scaldarsi.",
@@ -175,8 +185,15 @@
     {
       "mode": "a piedi",
       "line": null,
-      "distanceKm": 0.5,
-      "minutes": 7,
+      "distanceKm": 0.9,
+      "minutes": 13,
+      "note": "Verso Madison Square Park"
+    },
+    {
+      "mode": "a piedi",
+      "line": null,
+      "distanceKm": 1.0,
+      "minutes": 14,
       "note": "Verso Macy's Herald Square"
     },
     {

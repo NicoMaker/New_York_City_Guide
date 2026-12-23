@@ -17,47 +17,53 @@ export async function addDayMap(section, day) {
   const map = L.map(box, { scrollWheelZoom: false });
   map.createPane("base").style.zIndex = 150; // sotto le tessere
 
-  // tappe nello stesso punto: un solo segnaposto con più numeri
-  const places = new Map();
-  const path = [];
+  const stops = [];
   day.stops.forEach((s, i) => {
-    if (s.lat == null) return;
-    path.push([s.lat, s.lon]);
-    const key = `${s.lat},${s.lon}`;
-    if (!places.has(key)) places.set(key, []);
-    places.get(key).push({ n: i + 1, stop: s });
+    if (s.lat != null) stops.push({ n: i + 1, stop: s });
   });
+  const path = stops.map(({ stop }) => [stop.lat, stop.lon]);
 
-  // JFK è lontano: l'inquadratura parte sulle tappe in città
-  const inCity = path.filter(([, lon]) => lon < -73.85);
-  map.fitBounds(inCity.length ? inCity : path, {
-    padding: [30, 30],
-    maxZoom: 15,
-  });
+  // inquadra tutte le tappe, JFK compreso
+  map.fitBounds(path, { padding: [30, 30], maxZoom: 15 });
   L.polyline(path, { color: "#bf0a30", weight: 3, dashArray: "6 8" }).addTo(
     map,
   );
 
-  for (const list of places.values()) {
-    const { stop } = list[0];
-    const label = list.map((x) => x.n).join("·");
-    L.marker([stop.lat, stop.lon], {
-      icon: L.divIcon({
-        className: "pin",
-        html: `<span>${label}</span>`,
-        iconSize: [30, 30],
-      }),
-    })
-      .bindPopup(
-        list
-          .map(
-            (x) =>
-              `<b>${x.n}. ${esc(noFlag(x.stop.title))}</b><br>${esc(x.stop.time)}`,
-          )
-          .join("<br>"),
-      )
-      .addTo(map);
-  }
+  // tappe troppo vicine allo zoom attuale: un solo segnaposto con più numeri
+  const pins = L.layerGroup().addTo(map);
+  const drawPins = () => {
+    pins.clearLayers();
+    const groups = [];
+    for (const item of stops) {
+      const at = [item.stop.lat, item.stop.lon];
+      const point = map.latLngToLayerPoint(at);
+      const near = groups.find((g) => g.point.distanceTo(point) < 32);
+      if (near) near.list.push(item);
+      else groups.push({ at, point, list: [item] });
+    }
+    for (const { at, list } of groups) {
+      const label = list.map((x) => x.n).join("·");
+      const width = Math.max(30, label.length * 7 + 14);
+      L.marker(at, {
+        icon: L.divIcon({
+          className: "pin",
+          html: `<span>${label}</span>`,
+          iconSize: [width, 30],
+        }),
+      })
+        .bindPopup(
+          list
+            .map(
+              (x) =>
+                `<b>${x.n}. ${esc(noFlag(x.stop.title))}</b><br>${esc(x.stop.time)}`,
+            )
+            .join("<br>"),
+        )
+        .addTo(pins);
+    }
+  };
+  drawPins();
+  map.on("zoomend", drawPins);
 
   L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
     maxZoom: 19,

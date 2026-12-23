@@ -69,7 +69,9 @@
         "alt": "Terminal dell'aeroporto JFK pronto per il volo di rientro"
       },
       "address": "John F. Kennedy International Airport, Queens, NY 11430",
-      "mapQuery": "John F. Kennedy International Airport, Queens, NY 11430"
+      "mapQuery": "John F. Kennedy International Airport, Queens, NY 11430",
+      "lat": 40.6413,
+      "lon": -73.7781
     }
   ],
   "links": [

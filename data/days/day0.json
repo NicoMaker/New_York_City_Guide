@@ -1,6 +1,6 @@
 {
   "id": "day0",
-  "num": "00",
+  "num": "31",
   "color": "#F2B705",
   "title": "Arrivo & Capodanno a Times Square 🇺🇸",
   "date": "Giovedì 31 Dicembre 2026",
@@ -54,7 +54,9 @@
       "tag": "CIBO",
       "text": "Una volta dentro un recinto non si può più uscire né rientrare fino a mezzanotte passata, e non ci sono bagni: mangia qualcosa di semplice prima di entrare (pizza al trancio, bagel, hot dog di strada) e usa il bagno di un locale nei dintorni. Porta con te solo acqua e snack in tasca.",
       "address": "Intorno a Times Square, W 42nd-47th St",
-      "mapQuery": "Intorno a Times Square, W 42nd-47th St"
+      "mapQuery": "Intorno a Times Square, W 42nd-47th St",
+      "lat": 40.7567,
+      "lon": -73.987
     },
     {
       "time": "23:00",
