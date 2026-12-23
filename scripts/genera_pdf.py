@@ -3,13 +3,12 @@
 
 Uso (dalla cartella del progetto):  python3 scripts/genera_pdf.py
 Richiede: pip install playwright pypdf && playwright install chromium
-La copertina (pagina 1) viene ripresa dal PDF esistente.
 """
 import html, io, json, math, re
 from pathlib import Path
 from urllib.parse import quote
 from playwright.sync_api import sync_playwright
-from pypdf import PdfReader, PdfWriter
+from pypdf import PdfReader
 
 ROOT = Path(__file__).resolve().parent.parent
 PDF = ROOT / "Guida_New_York_2027_USA.pdf"
@@ -42,14 +41,14 @@ def mappa(day):
     k = min((W - 90) / max(max(xs) - min(xs), minimo), (H - 70) / max(max(ys) - min(ys), minimo * .6))
     cx, cy = (max(xs) + min(xs)) / 2, (max(ys) + min(ys)) / 2
     pr = lambda x, y: (W / 2 + (x - cx) * k, H / 2 - (y - cy) * k)
-    out = [f'<svg class="map" viewBox="0 0 {W} {H}"><rect width="{W}" height="{H}" fill="#b9d5ef"/>']
+    out = [f'<svg class="map" viewBox="0 0 {W} {H}"><rect width="{W}" height="{H}" fill="#cfe0f5"/>']
     for f in geo["features"]:
         g = f["geometry"]
         polys = g["coordinates"] if g["type"] == "MultiPolygon" else [g["coordinates"]]
         d = "".join("M" + "L".join("%.1f %.1f" % pr(*merc(*c[:2])) for c in r) + "Z" for p in polys for r in p)
-        out.append(f'<path d="{d}" fill="#f4ecd8" stroke="#8fa3c4" stroke-width=".7"/>')
+        out.append(f'<path d="{d}" fill="#f3f3f0" stroke="#c9ccd4" stroke-width=".7"/>')
     scr = [(n, pr(*p)) for (n, _, _), p in zip(pts, xy)]
-    out.append('<polyline fill="none" stroke="#bf0a30" stroke-width="2.5" stroke-dasharray="6 6" points="%s"/>'
+    out.append('<polyline fill="none" stroke="#ff4d5a" stroke-width="2.5" stroke-dasharray="6 6" points="%s"/>'
                % " ".join("%.1f,%.1f" % p for _, p in scr))
     groups = []  # segnaposti vicini uniti: nessun numero resta nascosto
     for n, p in scr:
@@ -59,7 +58,7 @@ def mappa(day):
         label = "·".join(map(str, ns))
         w = max(20, len(label) * 6.3 + 10)
         x, y = min(max(x, w / 2 + 3), W - w / 2 - 3), min(max(y, 13), H - 13)
-        out.append(f'<rect x="{x-w/2:.1f}" y="{y-10:.1f}" width="{w:.1f}" height="20" rx="10" fill="#0b1f44" stroke="#fff" stroke-width="2"/>'
+        out.append(f'<rect x="{x-w/2:.1f}" y="{y-10:.1f}" width="{w:.1f}" height="20" rx="10" fill="#111318" stroke="#fff" stroke-width="2"/>'
                    f'<text x="{x:.1f}" y="{y+3.8:.1f}" text-anchor="middle">{label}</text>')
     return "".join(out) + "</svg>"
 
@@ -88,7 +87,7 @@ def giorno(day):
     body = "".join(tappa(i + 1, s) + (tratta(links[i]) if i < len(stops) - 1 and i < len(links) else "")
                    for i, s in enumerate(stops))
     start = day.get("start")
-    return (f'<section><div class="banner" style="background-image:linear-gradient(#0b1f4455,#0b1f4499),url({art(day["title"])})">'
+    return (f'<section><div class="banner" style="background-image:linear-gradient(#0c0e1422,#0c0e14dd),url({art(day["title"])})">'
             f'<span>GIORNO {day["num"]}</span><h2>{e(day["title"])}</h2><div>{e(day["date"])}</div></div>'
             f'<p class="summary">{e(day["summary"])}</p>{mappa(day)}'
             '<small>I numeri sulla cartina corrispondono alle tappe (cartina schematica).</small>'
@@ -114,40 +113,52 @@ compra = ["Volo in elicottero (02/01, ore 16:00)", "Spettacolo a Broadway (02/01
           "Tour del Concorde (04/01)", "Verificare gli orari del 01/01"]
 
 font = lambda f, w, n: f"@font-face{{font-family:'{n}';font-weight:{w};src:url({(ROOT/'vendor/fonts'/f).as_uri()})}}"
-CSS = (font("bebas-neue-latin-400-normal.woff2", 400, "Bebas")
-       + "".join(font(f"inter-latin-{w}-normal.woff2", w, "InterG") for w in (400, 600, 700)) + """
+CSS = ("".join(font(f"inter-latin-{w}-normal.woff2", w, "InterG") for w in (400, 600, 700)) + """
 @page{size:A4;margin:11mm}
+@page cover{margin:0}
 *{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}
-html{background:#fbf7ef}body{margin:0;font:9.4pt/1.45 InterG,sans-serif;color:#0b1f44}
-h2,h3,.when,.title,.banner span,.row b{font-family:Bebas;font-weight:400;letter-spacing:.3px;margin:0}
+body{margin:0;font:9.2pt/1.5 InterG,sans-serif;color:#111318}
+h1,h2,h3{margin:0;letter-spacing:-.025em;font-weight:700}
 section{break-before:page}section:first-child{break-before:auto}
-.title{background:#0b1f44;color:#fff;text-align:center;font-size:19pt;border-radius:7px;padding:4px;margin:0 0 10px}
-.banner{height:52mm;border-radius:12px;background-size:cover;background-position:center;color:#fff;padding:15mm 14px 0}
-.banner span{background:#b22234;border-radius:6px;padding:3px 10px;font-size:12pt}
-.banner h2{font-size:23pt;margin-top:6px;line-height:1.05}
-.summary{border-left:3px solid #b22234;padding-left:11px;font-size:10pt}
-.map{display:block;width:100%;border:1px solid #0b1f44;border-radius:10px}
-.map text{font:700 11px InterG;fill:#fff}small{color:#5b6883;font-size:7pt}
-.stop{display:flex;border:1px solid #0b1f44;border-radius:8px;background:#fff;overflow:hidden;margin:7px 0;break-inside:avoid}
-.when{flex:0 0 17mm;background:#0b1f44;color:#fff;text-align:center;font-size:17pt;padding-top:7px}
-.when.piccolo{font-size:14pt}
-.when span{display:block;width:21px;height:21px;margin:5px auto;border-radius:50%;background:#f2b705;color:#0b1f44;font:700 8pt/21px InterG}
-.body{flex:1;padding:6px 10px}.body h3{font-size:13.5pt;line-height:1.1}
-.body em{font:700 7pt InterG;background:#f2b705;border-radius:9px;padding:1px 7px}.body p{margin:4px 0}
-.via{font-size:7pt;color:#5b6883}.via b{color:#b22234}a{color:#1e5aa8;text-decoration:none;font-weight:600}
-.art{flex:0 0 38mm;background-size:cover;background-position:center}
-.link{font-size:7.5pt;margin:0 0 0 8mm;padding:2px 0 2px 9px;border-left:2px dashed #f2b705;break-inside:avoid}
-.det{background:#fff;border:1px solid #ddd5c3;border-radius:5px;padding:4px 7px;font-weight:600;margin-top:2px}
+.cover{page:cover;height:297mm;width:210mm;background:linear-gradient(160deg,#2b3fa8,#0c0e14 55%);color:#fff;padding:22mm 18mm;position:relative}
+.cover h1{font-size:74pt;line-height:.9;letter-spacing:-.06em;margin:42mm 0 8mm}
+.cover .sub{font-size:17pt;font-weight:600;color:#ffc83d}.cover .lead{font-size:11pt;color:#c5c9d6;max-width:140mm}
+.flights{position:absolute;left:18mm;right:18mm;bottom:22mm;display:grid;grid-template-columns:1fr 1fr;gap:5mm}
+.flight{border:1px solid #ffffff30;background:#ffffff14;border-radius:16px;padding:14px 16px}
+.flight b{display:block;font-size:30pt;letter-spacing:-.04em}.flight small{color:#c5c9d6;display:block}
+.title{font-size:20pt;margin:0 0 10px}
+.banner{height:58mm;border-radius:18px;background-size:cover;background-position:center;color:#fff;padding:14px 18px;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start}
+.banner span{background:#fff;color:#111318;border-radius:99px;padding:2px 10px;font-weight:700;font-size:8pt;margin-bottom:auto}
+.banner h2{font-size:20pt;line-height:1.1;margin-bottom:2px}
+.summary{font-size:10pt;color:#4b505c}
+.map{display:block;width:100%;border-radius:16px}
+.map text{font:700 11px InterG;fill:#fff}small{color:#61656f;font-size:7pt}
+.stop{display:flex;gap:10px;border:1px solid #e4e4e1;border-radius:14px;padding:8px;margin:6px 0;break-inside:avoid}
+.when{flex:0 0 15mm;text-align:center;font-weight:700;font-size:10pt;background:#eeeeeb;border-radius:10px;padding-top:7px}
+.when.piccolo{font-size:9pt}
+.when span{display:block;width:20px;height:20px;margin:6px auto;border-radius:50%;background:#111318;color:#fff;font:700 8pt/20px InterG}
+.body{flex:1}.body h3{font-size:10.8pt;line-height:1.3;margin-bottom:2px}
+.body em{font:700 6.5pt InterG;letter-spacing:.05em;color:#3457f5}.body p{margin:3px 0}
+.via{font-size:7pt;color:#61656f}a{color:#3457f5;text-decoration:none;font-weight:600}
+.art{flex:0 0 33mm;background-size:cover;background-position:center;border-radius:10px}
+.link{font-size:7.5pt;color:#61656f;margin-left:9mm;padding:1px 0 1px 10px;border-left:2px solid #e4e4e1;break-inside:avoid}
+.det{background:#f3f3f0;border-radius:8px;padding:4px 8px;color:#111318;margin-top:2px}
 .chip{display:inline-block;width:13px;height:13px;border-radius:50%;color:#fff;font:700 7pt/13px InterG;text-align:center;margin-right:2px}
-.row{display:flex;gap:12px;align-items:center;background:#fff;border:1px solid #ddd5c3;border-radius:7px;margin:6px 0;overflow:hidden}
-.thumb{width:24mm;height:17mm;background-size:cover;background-position:center}.row b{color:#b22234;font-size:14pt;width:19mm}.row>div:last-child{flex:1}
+.row{display:flex;gap:12px;align-items:center;border:1px solid #e4e4e1;border-radius:14px;padding:6px;margin:6px 0}
+.thumb{width:24mm;height:16mm;border-radius:9px;background-size:cover;background-position:center}.row b{color:#3457f5;width:21mm}
 .tickets{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
-.ticket{border:1.5px dashed #b22234;background:#fff;border-radius:6px;padding:5px 8px;font-size:8pt}.ticket h3{font-size:11.5pt}
-.card{border-top:2px solid #0b1f44;background:#fff;padding:5px 9px;margin:8px 0;break-inside:avoid}.card h3{font-size:12pt}.card p{margin:2px 0}
+.ticket{background:#eeeeeb;border-radius:12px;padding:8px 10px;font-size:7.5pt;color:#61656f}.ticket h3{font-size:9.5pt;color:#111318}
+.card{background:#f3f3f0;border-radius:14px;padding:8px 12px;margin:7px 0;break-inside:avoid}.card h3{font-size:10.5pt}.card p{margin:2px 0}
 """)
+
+trip = load("trip.json")
+voli = "".join(f'<div class="flight"><small>{e(f["label"])}</small><b>{e(f["time"])}</b>{e(f["route"])}<small>{e(f["date"])}</small></div>' for f in trip["flights"])
+copertina = (f'<section class="cover"><h1>{"<br>".join(map(e, trip["titleLines"]))}</h1><p class="sub">{e(trip["sub"])}</p>'
+             f'<p class="lead">{e(trip["lead"])}</p><div class="flights">{voli}</div></section>')
 
 pages = [f'<section><h2 class="title">LA NOSTRA SETTIMANA</h2>{settimana}<h2 class="title" style="margin-top:12px">BIGLIETTI PRENOTATI</h2>'
          f'<div class="tickets">{tickets}</div><div class="card"><h3>DA COMPRARE SUBITO</h3>' + "".join(f"☐ {c}<br>" for c in compra) + "</div></section>"]
+pages.insert(0, copertina)
 pages += [giorno(d) for d in days]
 pages.append(f'<section><h2 class="title">COME MUOVERSI IN METRO</h2><p class="summary">{e(transit["intro"])} {e(transit["fare"])}</p>'
              + "".join(f'<div class="card">{chips(" ".join(l["codes"]))} <h3 style="display:inline">{e(l["name"])}</h3><p>{e(l["note"])}</p></div>' for l in transit["lines"]) + "</section>")
@@ -166,11 +177,5 @@ with sync_playwright() as p:
     b.close()
 tmp.unlink()
 
-cover = PdfReader(io.BytesIO(PDF.read_bytes())).pages[0]
-out = PdfWriter()
-out.add_page(cover)
-for pg in PdfReader(io.BytesIO(body)).pages:
-    out.add_page(pg)
-out.add_metadata({"/Title": "New York City 2027"})
-out.write(PDF)
-print("Creato", PDF.name, len(out.pages), "pagine")
+PDF.write_bytes(body)
+print("Creato", PDF.name, len(PdfReader(io.BytesIO(body)).pages), "pagine")
