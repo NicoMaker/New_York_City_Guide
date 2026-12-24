@@ -1,19 +1,110 @@
-.hero { color: #fff; padding: clamp(56px,10vw,110px) 0 96px;
-  background: linear-gradient(180deg, rgba(12,14,20,.55), rgba(12,14,20,.94)),
-    url("https://commons.wikimedia.org/wiki/Special:FilePath/New_York_City_Skyline_at_Dusk.jpg?width=1600") center / cover,
-    radial-gradient(120% 100% at 80% 0, #2b3fa8, var(--night) 60%); }
-.hero-badge { display: inline-block; margin: 0 0 18px; padding: 6px 14px; border-radius: 99px; background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.18); backdrop-filter: blur(12px); font-size: 12px; font-weight: 600; letter-spacing: .06em; }
-.hero h1 { margin: 0 0 16px; font-size: clamp(56px,15vw,136px); line-height: .9; letter-spacing: -.06em; font-weight: 700; }
-.hero .sub { margin: 0 0 8px; font-size: clamp(18px,3.5vw,24px); font-weight: 600; color: var(--gold); }
-.hero .lead { max-width: 580px; margin: 0 0 36px; color: rgba(255,255,255,.75); }
-.flight-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-.flight-card { display: flex; flex-direction: column; padding: 20px; border-radius: var(--radius); background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.16); backdrop-filter: blur(18px); }
-.fc-label { font-size: 11px; font-weight: 700; letter-spacing: .08em; color: rgba(255,255,255,.65); }
-.fc-route { margin-top: 10px; font-weight: 600; }
-.fc-time { font-size: 48px; font-weight: 700; letter-spacing: -.04em; line-height: 1.2; }
-.fc-date { margin-top: auto; padding-top: 10px; border-top: 1px solid rgba(255,255,255,.15); font-size: 13px; color: rgba(255,255,255,.7); }
-.glance-row { display: grid; grid-template-columns: repeat(4,1fr); gap: 12px; margin-top: -48px; margin-bottom: 36px; position: relative; }
-.glance-item { padding: 18px; border-radius: var(--radius); background: var(--surface); box-shadow: var(--shadow); }
-.gi-num { font-size: 34px; font-weight: 700; letter-spacing: -.04em; line-height: 1.2; color: var(--accent); }
-.gi-label { font-size: 13px; line-height: 1.35; color: var(--muted); }
-@media (max-width: 600px) { .flight-cards { grid-template-columns: 1fr; } .glance-row { grid-template-columns: 1fr 1fr; } }
+.hero {
+  color: #fff;
+  padding: clamp(56px, 10vw, 110px) 0 96px;
+  background:
+    linear-gradient(180deg, rgba(12, 14, 20, 0.55), rgba(12, 14, 20, 0.94)),
+    url("https://commons.wikimedia.org/wiki/Special:FilePath/New_York_City_Skyline_at_Dusk.jpg?width=1600")
+      center / cover,
+    radial-gradient(120% 100% at 80% 0, #2b3fa8, var(--night) 60%);
+}
+.hero-badge {
+  display: inline-block;
+  margin: 0 0 18px;
+  padding: 6px 14px;
+  border-radius: 99px;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(12px);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+}
+.hero h1 {
+  margin: 0 0 16px;
+  font-size: clamp(56px, 15vw, 136px);
+  line-height: 0.9;
+  letter-spacing: -0.06em;
+  font-weight: 700;
+}
+.hero .sub {
+  margin: 0 0 8px;
+  font-size: clamp(18px, 3.5vw, 24px);
+  font-weight: 600;
+  color: var(--gold);
+}
+.hero .lead {
+  max-width: 580px;
+  margin: 0 0 36px;
+  color: rgba(255, 255, 255, 0.75);
+}
+.flight-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+.flight-card {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  border-radius: var(--radius);
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  backdrop-filter: blur(18px);
+}
+.fc-label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: rgba(255, 255, 255, 0.65);
+}
+.fc-route {
+  margin-top: 10px;
+  font-weight: 600;
+}
+.fc-time {
+  font-size: 48px;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  line-height: 1.2;
+}
+.fc-date {
+  margin-top: auto;
+  padding-top: 10px;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.7);
+}
+.glance-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-top: -48px;
+  margin-bottom: 36px;
+  position: relative;
+}
+.glance-item {
+  padding: 18px;
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+.gi-num {
+  font-size: 34px;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  line-height: 1.2;
+  color: var(--accent);
+}
+.gi-label {
+  font-size: 13px;
+  line-height: 1.35;
+  color: var(--muted);
+}
+@media (max-width: 600px) {
+  .flight-cards {
+    grid-template-columns: 1fr;
+  }
+  .glance-row {
+    grid-template-columns: 1fr 1fr;
+  }
+}

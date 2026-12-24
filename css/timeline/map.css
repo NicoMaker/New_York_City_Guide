@@ -1,2 +1,25 @@
-.day-map { max-width: var(--content-w); height: clamp(300px,55vw,460px); margin: 0 auto 28px; border-radius: 28px; overflow: hidden; background: #a9cbe8; box-shadow: var(--shadow); isolation: isolate; }
-.pin span { display: grid; place-items: center; width: max-content; min-width: 30px; height: 30px; padding: 0 8px; border: 2px solid #fff; border-radius: 99px; background: #111318; color: #fff; font-size: 12px; font-weight: 700; box-shadow: 0 4px 10px rgba(0,0,0,.3); }
+.day-map {
+  max-width: var(--content-w);
+  height: clamp(300px, 55vw, 460px);
+  margin: 0 auto 28px;
+  border-radius: 28px;
+  overflow: hidden;
+  background: #a9cbe8;
+  box-shadow: var(--shadow);
+  isolation: isolate;
+}
+.pin span {
+  display: grid;
+  place-items: center;
+  width: max-content;
+  min-width: 30px;
+  height: 30px;
+  padding: 0 8px;
+  border: 2px solid #fff;
+  border-radius: 99px;
+  background: #111318;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}

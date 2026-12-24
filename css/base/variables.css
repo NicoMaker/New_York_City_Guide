@@ -1,30 +1,119 @@
 /* NYC TRIP GUIDE — design tokens */
-@font-face { font-family: "InterG"; font-weight: 400; font-display: swap; src: url("../../vendor/fonts/inter-latin-400-normal.woff2") format("woff2"); }
-@font-face { font-family: "InterG"; font-weight: 600; font-display: swap; src: url("../../vendor/fonts/inter-latin-600-normal.woff2") format("woff2"); }
-@font-face { font-family: "InterG"; font-weight: 700; font-display: swap; src: url("../../vendor/fonts/inter-latin-700-normal.woff2") format("woff2"); }
+@font-face {
+  font-family: "InterG";
+  font-weight: 400;
+  font-display: swap;
+  src: url("../../vendor/fonts/inter-latin-400-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "InterG";
+  font-weight: 600;
+  font-display: swap;
+  src: url("../../vendor/fonts/inter-latin-600-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "InterG";
+  font-weight: 700;
+  font-display: swap;
+  src: url("../../vendor/fonts/inter-latin-700-normal.woff2") format("woff2");
+}
 
 :root {
-  --bg: #f6f6f4; --surface: #fff; --soft: #eeeeeb; --ink: #111318; --muted: #61656f;
-  --line: rgba(17,19,24,.09); --accent: #3457f5; --hot: #ff4d5a; --gold: #ffc83d;
-  --night: #0c0e14; --radius: 22px; --content-w: 860px;
-  --shadow: 0 1px 2px rgba(17,19,24,.04), 0 12px 32px -16px rgba(17,19,24,.18);
+  --bg: #f6f6f4;
+  --surface: #fff;
+  --soft: #eeeeeb;
+  --ink: #111318;
+  --muted: #61656f;
+  --line: rgba(17, 19, 24, 0.09);
+  --accent: #3457f5;
+  --hot: #ff4d5a;
+  --gold: #ffc83d;
+  --night: #0c0e14;
+  --radius: 22px;
+  --content-w: 860px;
+  --shadow:
+    0 1px 2px rgba(17, 19, 24, 0.04), 0 12px 32px -16px rgba(17, 19, 24, 0.18);
   --font: "InterG", system-ui, -apple-system, "Segoe UI", sans-serif;
 }
 @media (prefers-color-scheme: dark) {
-  :root { --bg: #0c0e14; --surface: #161922; --soft: #222633; --ink: #f2f3f5; --muted: #a2a7b4;
-    --line: rgba(255,255,255,.09); --accent: #8098ff; --shadow: 0 12px 32px -16px rgba(0,0,0,.6); }
+  :root {
+    --bg: #0c0e14;
+    --surface: #161922;
+    --soft: #222633;
+    --ink: #f2f3f5;
+    --muted: #a2a7b4;
+    --line: rgba(255, 255, 255, 0.09);
+    --accent: #8098ff;
+    --shadow: 0 12px 32px -16px rgba(0, 0, 0, 0.6);
+  }
 }
-* { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
-body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.6 var(--font); -webkit-font-smoothing: antialiased; }
-h1, h2, h3 { text-wrap: balance; }
-img { max-width: 100%; display: block; }
-a { color: inherit; }
-button { font-family: inherit; }
-:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
-.wrap { max-width: var(--content-w); margin: 0 auto; padding: 0 20px; }
-.old-glory-bar, .hero-stars { display: none; }
-.skeleton { padding: 40px 20px; text-align: center; color: var(--muted); }
-.section-title { max-width: var(--content-w); margin: 0 auto 8px; font-size: clamp(28px,6vw,44px); font-weight: 700; letter-spacing: -.035em; line-height: 1.1; }
-.section-lead { max-width: var(--content-w); margin: 0 auto 28px; color: var(--muted); }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation: none !important; transition: none !important; } }
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 16px/1.6 var(--font);
+  -webkit-font-smoothing: antialiased;
+}
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+img {
+  max-width: 100%;
+  display: block;
+}
+a {
+  color: inherit;
+}
+button {
+  font-family: inherit;
+}
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+.wrap {
+  max-width: var(--content-w);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+.old-glory-bar,
+.hero-stars {
+  display: none;
+}
+.skeleton {
+  padding: 40px 20px;
+  text-align: center;
+  color: var(--muted);
+}
+.section-title {
+  max-width: var(--content-w);
+  margin: 0 auto 8px;
+  font-size: clamp(28px, 6vw, 44px);
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  line-height: 1.1;
+}
+.section-lead {
+  max-width: var(--content-w);
+  margin: 0 auto 28px;
+  color: var(--muted);
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

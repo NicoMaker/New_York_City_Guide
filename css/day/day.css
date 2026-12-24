@@ -1,9 +1,56 @@
-.day-section { padding: 64px 20px 24px; scroll-margin-top: 58px; }
-.day-head, .day-banner-wrap, .day-summary { max-width: var(--content-w); margin-inline: auto; }
-.day-head { margin-bottom: 20px; display: flex; flex-direction: column-reverse; align-items: flex-start; gap: 6px; }
-.street-sign h2 { margin: 0; font-size: clamp(26px,5.5vw,40px); font-weight: 700; line-height: 1.12; letter-spacing: -.035em; }
-.day-date { font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--line-color, var(--accent)); }
-.day-banner-wrap { margin-bottom: 20px; border-radius: 28px; overflow: hidden; background: var(--night); box-shadow: var(--shadow); }
-.day-banner-wrap img { width: 100%; height: clamp(220px,44vw,400px); object-fit: cover; }
-.day-summary { margin-bottom: 24px; font-size: 17px; color: var(--muted); }
-.stop-img { width: 100%; max-height: 360px; aspect-ratio: 16/9; object-fit: cover; margin-top: 16px; border-radius: 16px; }
+.day-section {
+  padding: 64px 20px 24px;
+  scroll-margin-top: 58px;
+}
+.day-head,
+.day-banner-wrap,
+.day-summary {
+  max-width: var(--content-w);
+  margin-inline: auto;
+}
+.day-head {
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: flex-start;
+  gap: 6px;
+}
+.street-sign h2 {
+  margin: 0;
+  font-size: clamp(26px, 5.5vw, 40px);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.035em;
+}
+.day-date {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--line-color, var(--accent));
+}
+.day-banner-wrap {
+  margin-bottom: 20px;
+  border-radius: 28px;
+  overflow: hidden;
+  background: var(--night);
+  box-shadow: var(--shadow);
+}
+.day-banner-wrap img {
+  width: 100%;
+  height: clamp(220px, 44vw, 400px);
+  object-fit: cover;
+}
+.day-summary {
+  margin-bottom: 24px;
+  font-size: 17px;
+  color: var(--muted);
+}
+.stop-img {
+  width: 100%;
+  max-height: 360px;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+  margin-top: 16px;
+  border-radius: 16px;
+}
